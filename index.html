@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob:; script-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://www.gstatic.com https://apis.google.com https://accounts.google.com https://*.firebaseapp.com https://challenges.cloudflare.com; style-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' data: blob: https://*.googleapis.com wss://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://*.gstatic.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.mymemory.translated.net https://translate.googleapis.com https://challenges.cloudflare.com; frame-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' https://*.firebaseapp.com https://accounts.google.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; child-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' https: data: blob:;" />
   <title>Prism</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='26,12 26,52 44,36 44,36 72,52 57,28' fill='%23665bff'/%3E%3Cpolygon points='26,52 44,36 44,88 26,88' fill='%231a368a'/%3E%3Cpolygon points='57,28 92,48 74,60 64,49' fill='%23f43f97'/%3E%3Cpolygon points='44,62 64,49 74,60 56,73' fill='%23f59e0b'/%3E%3C/svg%3E" />
-  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=V8OdtAAhzX9D2CTph3_XqeX2-W9DNz4KfXbh25NRa5qwyCUzBTantp6AAavtliArebwE7k-a69uqeF-NPNkAq7B7-tossi7SP7Ty3HnfgiPK50HBQpVIYqVYvACdqMDn6tLBSqo8lvxKUUhFHvKDXPoJUzc23Jxson1V93KfoxZ9CKOx5yZDcxb78rzDrjNhAJb0d-2xG19wb3UKfqwFRvAdZbqYwrH4Y-Vex8TcjAOdnPhodmr8dvHfsQVJ1g9G9zkwdZlM7y3NAPqTAbcqp_rs8izLKMXk6nrhl3QZwyyvdR6mRpSAE4BqGHrpS5R3wFEVCCdmzENUl4imRGm2gQ" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=0-PLoairvDFd_UOrfw4co8859AwXrOW8OLSsHM55RTWWx3WMWIqxcLGekszNdHRvGC_5z4akgk3ZaT14oeOBT0jmtHvxcfk7R0cF4YdBNMdN23vvnFWm1zBRgjMSZBkkCKx_pV-s_ZwFBb-EVhYJ3yfFshISSMXzZMqfL-M6Gepghr9dRna_uoy2DuCrirLIoQoqVDVW34H0umtuKpElLqM7Km0vvgNhCI_m5M-7hBxB-rmJLq9HxbeHIPtY6UVkYCneru7BMZb9Hy76TmS9r__MpzwJjewDwHzU2CA1-i4g5AGUKbIvvpVUArXn7-6uaNx1BmTqZIt2ZbYFH9QcPQ" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -806,6 +806,11 @@
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" /></svg>
               <span>Лента</span>
             </button>
+            <button type="button" data-nav="subscriptions" class="nav-item liquid-btn justify-start px-4 py-2.5 text-sm w-full">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              <span>Подписки</span>
+              <span id="navSubsBadge" class="hidden ml-auto px-2 py-0.5 text-[10px] rounded-full bg-cyan-500/80 text-white font-bold">0</span>
+            </button>
             <button type="button" data-nav="people" class="nav-item liquid-btn justify-start px-4 py-2.5 text-sm w-full">
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
               <span>Люди</span>
@@ -858,11 +863,21 @@
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap gap-2">
                 <button type="button" data-feed-filter="all" class="liquid-btn px-3.5 py-1.5 text-xs">Все посты</button>
+                <button type="button" data-feed-filter="subscriptions" class="liquid-btn px-3.5 py-1.5 text-xs">Подписки</button>
                 <button type="button" data-feed-filter="friends" class="liquid-btn px-3.5 py-1.5 text-xs">Только друзья</button>
                 <button type="button" data-feed-filter="saved" class="liquid-btn px-3.5 py-1.5 text-xs">Сохранённое</button>
               </div>
               <div id="activeTagBadge" class="hidden"></div>
             </div>
+          </div>
+
+          <!-- Заголовок специальной ленты подписок -->
+          <div id="subscriptionsFeedBanner" class="hidden glass-panel rounded-3xl p-4 flex flex-wrap items-center justify-between gap-3 animate-enter">
+            <div class="min-w-0 flex-1">
+              <div class="text-sm font-extrabold">Лента подписок</div>
+              <div id="subscriptionsFeedDesc" class="text-xs font-body opacity-75">Здесь отображаются посты только тех людей, на которых вы подписаны</div>
+            </div>
+            <button type="button" id="subsManagePeopleBtn" class="liquid-btn px-3.5 py-1.5 text-xs">Мои подписки</button>
           </div>
 
           <!-- Композер нового поста -->
@@ -925,8 +940,11 @@
     <!-- Мобильная нижняя навигация -->
     <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 px-3 pb-3 pt-1 pointer-events-none">
       <div class="glass-panel rounded-3xl p-1.5 flex items-center justify-around gap-1 pointer-events-auto max-w-md mx-auto">
-        <button type="button" data-nav="feed" class="mobile-nav-item liquid-btn px-3 py-2 text-[11px] flex-1">
+        <button type="button" data-nav="feed" class="mobile-nav-item liquid-btn px-2.5 py-2 text-[11px] flex-1" title="Лента">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" /></svg>
+        </button>
+        <button type="button" data-nav="subscriptions" class="mobile-nav-item liquid-btn px-2.5 py-2 text-[11px] flex-1" title="Подписки">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
         </button>
         <button type="button" data-nav="people" class="mobile-nav-item liquid-btn px-3 py-2 text-[11px] flex-1 relative">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
@@ -1079,7 +1097,7 @@
 
     const IDB_NAME = 'PrismPersistentDB';
     const IDB_STORE = 'kv';
-    const ONLINE_THRESHOLD_MS = 120000;
+    const ONLINE_THRESHOLD_MS = 180000;
 
     const PROFILE_GRADIENTS = [
       'linear-gradient(135deg, #635bff, #f43f97)',
@@ -1146,9 +1164,9 @@
       },
       {
         id: 'customThemes',
-        title: 'Темы оформления (Чёрная, Белая, Серая)',
+        title: 'Градиентные темы оформления',
         badge: 'Lab 0.6',
-        desc: 'Открывает переключение между чёрной, белой и серой темами интерфейса.'
+        desc: 'Открывает коллекцию из 16 градиентных и неоновых тем интерфейса с живыми цветными переливами.'
       }
     ];
 
@@ -1173,7 +1191,7 @@
       }
     ];
 
-    const THEME_PRESETS = {
+    const BASIC_THEMES = {
       black: {
         name: 'Чёрная', light: false,
         base: '#050507', radial: '#141418', o1: '#27272a', o2: '#3f3f46', o3: '#18181b', o4: '#52525b'
@@ -1187,6 +1205,75 @@
         base: '#1f232b', radial: '#383e4a', o1: '#64748b', o2: '#475569', o3: '#94a3b8', o4: '#334155'
       }
     };
+
+    const GRADIENT_THEMES = {
+      dark_prism: {
+        name: 'Dark Prism', light: false,
+        base: '#050610', radial: '#141b47', o1: '#635bff', o2: '#06b6d4', o3: '#f43f97', o4: '#f59e0b'
+      },
+      deep_aurora: {
+        name: 'Deep Aurora', light: false,
+        base: '#030d12', radial: '#0c2e38', o1: '#00f5d4', o2: '#635bff', o3: '#10b981', o4: '#0284c7'
+      },
+      sunset_liquid: {
+        name: 'Sunset Liquid', light: false,
+        base: '#120612', radial: '#34112b', o1: '#fb7185', o2: '#f59e0b', o3: '#c026d3', o4: '#f97316'
+      },
+      cyber_neon: {
+        name: 'Cyber Neon', light: false,
+        base: '#070314', radial: '#1b0b3b', o1: '#00f0ff', o2: '#ff007f', o3: '#7c3aed', o4: '#22c55e'
+      },
+      emerald_forest: {
+        name: 'Emerald Mist', light: false,
+        base: '#04100b', radial: '#0d3324', o1: '#10b981', o2: '#14b8a6', o3: '#84cc16', o4: '#06b6d4'
+      },
+      royal_gold: {
+        name: 'Royal Gold', light: false,
+        base: '#0c0905', radial: '#2b1e0c', o1: '#f59e0b', o2: '#eab308', o3: '#d97706', o4: '#a855f7'
+      },
+      ocean_abyss: {
+        name: 'Ocean Abyss', light: false,
+        base: '#030a18', radial: '#0c254a', o1: '#3b82f6', o2: '#06b6d4', o3: '#6366f1', o4: '#38bdf8'
+      },
+      midnight_obsidian: {
+        name: 'Obsidian Pulse', light: false,
+        base: '#06060c', radial: '#1b1a36', o1: '#6366f1', o2: '#8b5cf6', o3: '#ec4899', o4: '#0ea5e9'
+      },
+      crimson_ember: {
+        name: 'Crimson Ember', light: false,
+        base: '#120508', radial: '#380e18', o1: '#ef4444', o2: '#f97316', o3: '#be123c', o4: '#fbbf24'
+      },
+      cosmic_violet: {
+        name: 'Cosmic Violet', light: false,
+        base: '#0b0418', radial: '#26104a', o1: '#a855f7', o2: '#ec4899', o3: '#6366f1', o4: '#38bdf8'
+      },
+      solar_flare: {
+        name: 'Solar Flare', light: false,
+        base: '#140804', radial: '#3d190a', o1: '#f97316', o2: '#ef4444', o3: '#eab308', o4: '#f43f5e'
+      },
+      velvet_rose: {
+        name: 'Velvet Rose', light: false,
+        base: '#140710', radial: '#38122b', o1: '#f43f5e', o2: '#d946ef', o3: '#fb7185', o4: '#a855f7'
+      },
+      toxic_lime: {
+        name: 'Matrix Lime', light: false,
+        base: '#040e06', radial: '#102e16', o1: '#84cc16', o2: '#22c55e', o3: '#14b8a6', o4: '#eab308'
+      },
+      crystal_light: {
+        name: 'Crystal Light', light: true,
+        base: '#e8eef9', radial: '#ffffff', o1: '#635bff', o2: '#38bdf8', o3: '#f43f97', o4: '#f59e0b'
+      },
+      sakura_dream: {
+        name: 'Sakura Dream', light: true,
+        base: '#fdf2f8', radial: '#ffffff', o1: '#f472b6', o2: '#c084fc', o3: '#fb7185', o4: '#fbbf24'
+      },
+      arctic_ice: {
+        name: 'Arctic Ice', light: true,
+        base: '#ecfeff', radial: '#ffffff', o1: '#06b6d4', o2: '#38bdf8', o3: '#818cf8', o4: '#2dd4bf'
+      }
+    };
+
+    const THEME_PRESETS = { ...BASIC_THEMES, ...GRADIENT_THEMES };
 
     let storageMode = 'local';
     let db = null;
@@ -1246,12 +1333,15 @@
     let authFormOpenedAt = Date.now();
     let pendingGoogleAuthUser = null;
     const inFlightActions = new Set();
+    let lastUsersStructuralSig = '';
+    let deferredFeedRefresh = false;
 
     let appearance = {
       blur: 22,
       opacity: 0.11,
       gradientIntensity: 0.88,
       theme: 'black',
+      basicTheme: 'black',
       glassStyle: 'liquid',
       cardRadius: 'lg',
       fontMode: 'mixed',
@@ -1449,14 +1539,30 @@
       updateLightboxView();
     }
 
+    function parseTimestampMs(val) {
+      if (!val) return 0;
+      if (typeof val === 'number') {
+        return val > 1e11 ? val : val * 1000;
+      }
+      if (typeof val === 'object') {
+        if (typeof val.toMillis === 'function') return val.toMillis();
+        if (typeof val.seconds === 'number') return val.seconds * 1000;
+      }
+      const parsed = new Date(val).getTime();
+      return Number.isNaN(parsed) ? 0 : parsed;
+    }
+
     function isUserOnline(user) {
       if (!user) return false;
       if (user.privacy && user.privacy.showOnline === false) return false;
-      return (Date.now() - (Number(user.lastSeen) || 0)) < ONLINE_THRESHOLD_MS;
+      if (currentAccountId && user.id === currentAccountId) return true;
+      const lastMs = parseTimestampMs(user.lastSeen);
+      if (!lastMs) return false;
+      return (Date.now() - lastMs) < ONLINE_THRESHOLD_MS;
     }
 
     function formatRelativeTime(iso) {
-      const ts = new Date(iso).getTime();
+      const ts = parseTimestampMs(iso);
       if (!ts || Number.isNaN(ts)) return 'недавно';
       const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
       if (diffSec < 45) return 'только что';
@@ -1985,9 +2091,15 @@
     function applyAppearance() {
       const root = document.documentElement;
       const currentMe = getCurrentUser();
-      const canUseThemes = isUserVerified(currentMe) && hasEarlyFeature(currentMe, 'customThemes');
-      const effectiveThemeKey = (canUseThemes && THEME_PRESETS[appearance.theme]) ? appearance.theme : 'black';
-      const th = THEME_PRESETS[effectiveThemeKey] || THEME_PRESETS.black;
+      const canUseGradientThemes = isUserVerified(currentMe) && hasEarlyFeature(currentMe, 'customThemes');
+      const fallbackBasic = BASIC_THEMES[appearance.basicTheme] ? appearance.basicTheme : 'black';
+      let effectiveThemeKey = fallbackBasic;
+      if (BASIC_THEMES[appearance.theme]) {
+        effectiveThemeKey = appearance.theme;
+      } else if (canUseGradientThemes && GRADIENT_THEMES[appearance.theme]) {
+        effectiveThemeKey = appearance.theme;
+      }
+      const th = THEME_PRESETS[effectiveThemeKey] || BASIC_THEMES.black;
       const radiusMap = { sm: '0.85rem', md: '1.2rem', lg: '1.5rem', xl: '2rem' };
       const scaleMap = { sm: 0.92, md: 1, lg: 1.09 };
 
@@ -2139,11 +2251,13 @@
       const fromId = raw.fromId || raw.requesterId || raw.user1;
       const toId = raw.toId || raw.recipientId || raw.user2;
       if (!fromId || !toId || fromId === toId) return null;
+      const isFollow = raw.type === 'follow' || raw.status === 'following';
       return {
-        id: String(raw.id || uid('fr')),
+        id: String(raw.id || uid(isFollow ? 'sub' : 'fr')),
+        type: isFollow ? 'follow' : 'friend',
         fromId: String(fromId),
         toId: String(toId),
-        status: raw.status === 'accepted' ? 'accepted' : 'pending',
+        status: isFollow ? 'following' : (raw.status === 'accepted' ? 'accepted' : 'pending'),
         createdAt: raw.createdAt || new Date().toISOString()
       };
     }
@@ -2197,7 +2311,12 @@
     }
 
     function mergeFriendships(base, incoming) {
-      const pairKey = (f) => [f.fromId, f.toId].sort().join('::');
+      const pairKey = (f) => {
+        const isFollow = f.type === 'follow' || f.status === 'following';
+        return isFollow
+          ? `follow::${f.fromId}::${f.toId}`
+          : `friend::${[f.fromId, f.toId].sort().join('::')}`;
+      };
       const map = new Map();
       base.forEach(f => { if (f) map.set(pairKey(f), f); });
       let addedCount = 0;
@@ -2397,15 +2516,35 @@
       }
     }
 
+    function getMemoryList(colName) {
+      if (colName === 'prism_users') return usersList;
+      if (colName === 'prism_posts') return postsList;
+      if (colName === 'prism_friendships') return friendshipsList;
+      return usersList;
+    }
+
+    function resolveDocId(colName, id, override = null) {
+      if (override) return override;
+      const list = getMemoryList(colName);
+      const found = list.find(x => x && (x.id === id || x._docId === id));
+      return found?._docId || id;
+    }
+
     async function dbCreate(colName, id, data) {
       const safeData = colName === 'prism_users' ? stripPrivateUserFields(data) : data;
       assertSafePayloadSize(safeData);
       if (storageMode === 'firebase' && db && firebaseUser) {
         await setDoc(doc(db, 'artifacts', appId, 'public', 'data', colName, id), safeData, { merge: true });
       }
+      const list = getMemoryList(colName);
+      const memIdx = list.findIndex(x => x && (x.id === id || x._docId === id));
+      const memItem = { ...safeData, id: safeData.id || id, _docId: id };
+      if (memIdx === -1) list.push(memItem);
+      else list[memIdx] = { ...list[memIdx], ...memItem };
+
       const key = colKey(colName);
       const items = readJsonLS(key, []);
-      const idx = items.findIndex(x => x.id === id);
+      const idx = items.findIndex(x => x && x.id === id);
       if (idx === -1) items.push(safeData);
       else items[idx] = { ...items[idx], ...safeData };
       persistCoreLocal(colName, items);
@@ -2418,12 +2557,30 @@
     async function dbUpdate(colName, id, patch) {
       const safePatch = colName === 'prism_users' ? stripPrivateUserFields(patch) : patch;
       assertSafePayloadSize(safePatch);
-      if (storageMode === 'firebase' && db && firebaseUser) {
-        await setDoc(doc(db, 'artifacts', appId, 'public', 'data', colName, id), safePatch, { merge: true });
+      const docId = resolveDocId(colName, id);
+
+      // Оптимистичное обновление в памяти, чтобы настройки не откатывались назад
+      const list = getMemoryList(colName);
+      const memIdx = list.findIndex(x => x && (x.id === id || x._docId === id || x._docId === docId));
+      const prevMemItem = memIdx !== -1 ? { ...list[memIdx] } : null;
+      if (memIdx !== -1) {
+        list[memIdx] = { ...list[memIdx], ...safePatch };
       }
+
+      if (storageMode === 'firebase' && db && firebaseUser) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', colName, docId), safePatch, { merge: true });
+        } catch (err) {
+          if (memIdx !== -1 && prevMemItem) {
+            list[memIdx] = prevMemItem;
+          }
+          throw err;
+        }
+      }
+
       const key = colKey(colName);
       const items = readJsonLS(key, []);
-      const idx = items.findIndex(x => x.id === id);
+      const idx = items.findIndex(x => x && (x.id === id || x._docId === docId));
       if (idx !== -1) {
         items[idx] = { ...items[idx], ...safePatch };
       } else {
@@ -2437,22 +2594,32 @@
     }
 
     async function dbDelete(colName, id, docIdOverride = null) {
-      const targetDocIds = [...new Set([docIdOverride, id].filter(Boolean))];
+      const resolvedDocId = resolveDocId(colName, id, docIdOverride);
+      const targetDocIds = [...new Set([resolvedDocId, docIdOverride, id].filter(Boolean))];
       if (storageMode === 'firebase' && db && firebaseUser) {
+        let deletedAnyInCloud = false;
+        let lastCloudError = null;
         for (const docId of targetDocIds) {
           const ref = doc(db, 'artifacts', appId, 'public', 'data', colName, docId);
           try {
             await deleteDoc(ref);
+            deletedAnyInCloud = true;
           } catch (delErr) {
+            lastCloudError = delErr;
             try {
               const tombstone = colName === 'prism_users'
                 ? { deleted: true, banned: true, forceLogoutAt: Date.now() }
                 : { deleted: true };
               await setDoc(ref, tombstone, { merge: true });
+              deletedAnyInCloud = true;
             } catch (e2) {
+              lastCloudError = e2;
               console.error('dbDelete fallback error:', e2);
             }
           }
+        }
+        if (!deletedAnyInCloud && lastCloudError) {
+          throw lastCloudError;
         }
       }
       const key = colKey(colName);
@@ -2465,7 +2632,7 @@
       } else if (colName === 'prism_friendships') {
         friendshipsList = friendshipsList.filter(x => x.id !== id && !targetDocIds.includes(x._docId));
       }
-      if (storageMode !== 'firebase' && getCurrentUser()) {
+      if (getCurrentUser()) {
         renderAll();
       }
     }
@@ -2539,17 +2706,23 @@
       return currentAccountId ? getUserById(currentAccountId) : null;
     }
 
+    function isFollowRecord(f) {
+      return !!f && (f.type === 'follow' || f.status === 'following');
+    }
+
     function getFriendshipRecord(uidA, uidB) {
       return friendshipsList.find(f =>
-        (f.fromId === uidA && f.toId === uidB) ||
-        (f.fromId === uidB && f.toId === uidA)
+        !isFollowRecord(f) && (
+          (f.fromId === uidA && f.toId === uidB) ||
+          (f.fromId === uidB && f.toId === uidA)
+        )
       ) || null;
     }
 
     function getFriendIds(userId) {
       const ids = new Set();
       friendshipsList.forEach(f => {
-        if (f.status !== 'accepted') return;
+        if (isFollowRecord(f) || f.status !== 'accepted') return;
         if (f.fromId === userId) ids.add(f.toId);
         if (f.toId === userId) ids.add(f.fromId);
       });
@@ -2557,7 +2730,57 @@
     }
 
     function getIncomingRequests(userId) {
-      return friendshipsList.filter(f => f.status === 'pending' && f.toId === userId);
+      return friendshipsList.filter(f => !isFollowRecord(f) && f.status === 'pending' && f.toId === userId);
+    }
+
+    function getFollowRecord(followerId, targetId) {
+      return friendshipsList.find(f =>
+        isFollowRecord(f) && f.fromId === followerId && f.toId === targetId
+      ) || null;
+    }
+
+    function isFollowingUser(followerId, targetId) {
+      if (!followerId || !targetId || followerId === targetId) return false;
+      return !!getFollowRecord(followerId, targetId);
+    }
+
+    function getFollowingIds(userId) {
+      const ids = new Set();
+      friendshipsList.forEach(f => {
+        if (isFollowRecord(f) && f.fromId === userId) ids.add(f.toId);
+      });
+      return ids;
+    }
+
+    function getFollowerIds(userId) {
+      const ids = new Set();
+      friendshipsList.forEach(f => {
+        if (isFollowRecord(f) && f.toId === userId) ids.add(f.fromId);
+      });
+      return ids;
+    }
+
+    async function toggleFollowUser(targetId) {
+      const me = getCurrentUser();
+      const target = getUserById(targetId);
+      if (!me || !target || me.id === targetId) return;
+      const existing = getFollowRecord(me.id, targetId);
+      if (existing) {
+        await dbDelete('prism_friendships', existing.id, existing._docId || existing.id);
+        showToast(`Вы отписались от ${target.name}`, 'info');
+      } else {
+        const sub = {
+          id: uid('sub'),
+          type: 'follow',
+          fromId: me.id,
+          toId: targetId,
+          status: 'following',
+          createdAt: new Date().toISOString()
+        };
+        await dbCreate('prism_friendships', sub.id, sub);
+        showToast(`Вы подписались на ${target.name}`, 'success');
+      }
+      renderAll();
     }
 
     function getRelationStatus(meId, targetId) {
@@ -2602,15 +2825,27 @@
     /* =========================================================
        ПРИСУТСТВИЕ ОНЛАЙН И УПРАВЛЕНИЕ СЕССИЕЙ
        ========================================================= */
+    let presenceVisibilityBound = false;
+
+    function pingPresenceNow() {
+      const me = getCurrentUser();
+      if (!me || me.deleted || me.banned) return;
+      const now = Date.now();
+      me.lastSeen = now;
+      dbUpdate('prism_users', me._docId || me.id, { lastSeen: now }).catch(() => {});
+    }
+
     function startPresenceHeartbeat() {
       stopPresenceHeartbeat();
-      const beat = () => {
-        const me = getCurrentUser();
-        if (!me || me.deleted || me.banned) return;
-        dbUpdate('prism_users', me._docId || me.id, { lastSeen: Date.now() }).catch(() => {});
-      };
-      beat();
-      presenceInterval = setInterval(beat, 30000);
+      pingPresenceNow();
+      presenceInterval = setInterval(pingPresenceNow, 25000);
+      if (!presenceVisibilityBound) {
+        presenceVisibilityBound = true;
+        window.addEventListener('focus', pingPresenceNow);
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden) pingPresenceNow();
+        });
+      }
     }
 
     function stopPresenceHeartbeat() {
@@ -2811,7 +3046,7 @@
           showToast('Ваш аккаунт был удалён администратором.', 'error');
         } else if (enforceCurrentAccountStatus()) {
           applyAppearance();
-          renderAll();
+          renderAll({ fromSnapshot: true });
         }
       }
     }
@@ -2862,7 +3097,17 @@
     /* =========================================================
        РЕНДЕРИНГ ИНТЕРФЕЙСА
        ========================================================= */
-    function renderAll() {
+    function isUserEditingFieldInside(containerId) {
+      const active = document.activeElement;
+      if (!active) return false;
+      const tag = active.tagName;
+      if (tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') return false;
+      const container = document.getElementById(containerId);
+      return !!(container && container.contains(active));
+    }
+
+    function renderAll(opts = {}) {
+      const fromSnapshot = !!opts.fromSnapshot;
       const me = getCurrentUser();
       if (!me) return;
       if (!enforceCurrentAccountStatus()) return;
@@ -2871,19 +3116,35 @@
       renderRightColumn(me);
       updateNavStates();
 
-      document.getElementById('feedSection').classList.toggle('hidden', activeTab !== 'feed' && activeTab !== 'saved');
+      const isFeedLike = activeTab === 'feed' || activeTab === 'saved' || activeTab === 'subscriptions';
+      document.getElementById('feedSection').classList.toggle('hidden', !isFeedLike);
       document.getElementById('peopleSection').classList.toggle('hidden', activeTab !== 'people');
       document.getElementById('profileSection').classList.toggle('hidden', activeTab !== 'profile');
       document.getElementById('settingsSection').classList.toggle('hidden', activeTab !== 'settings');
 
-      if (activeTab === 'feed' || activeTab === 'saved') {
-        renderFeedSection(me);
+      if (isFeedLike) {
+        if (fromSnapshot && isUserEditingFieldInside('postsContainer')) {
+          deferredFeedRefresh = true;
+        } else {
+          deferredFeedRefresh = false;
+          renderFeedSection(me);
+        }
       } else if (activeTab === 'people') {
-        renderPeopleSection(me);
+        if (!(fromSnapshot && isUserEditingFieldInside('peopleSection'))) {
+          renderPeopleSection(me);
+        }
       } else if (activeTab === 'profile') {
-        renderProfileSection(me);
+        if (!(fromSnapshot && isUserEditingFieldInside('profileSection'))) {
+          renderProfileSection(me);
+        }
       } else if (activeTab === 'settings') {
-        renderSettingsSection();
+        // Не перерисовываем открытую вкладку настроек при фоновых обновлениях Firestore,
+        // чтобы введённые поля, ползунки и переключатели не сбрасывались
+        if (!fromSnapshot) {
+          renderSettingsSection();
+        } else if (settingsSubTab === 'moderation' && !isUserEditingFieldInside('settingsSection')) {
+          renderSettingsSection();
+        }
       }
     }
 
@@ -2895,6 +3156,17 @@
     }
 
     function renderSidebarAndMobile(me) {
+      const subsCount = getFollowingIds(me.id).size;
+      const subsBadge = document.getElementById('navSubsBadge');
+      if (subsBadge) {
+        if (subsCount > 0) {
+          subsBadge.textContent = String(subsCount);
+          subsBadge.classList.remove('hidden');
+        } else {
+          subsBadge.classList.add('hidden');
+        }
+      }
+
       const incomingCount = getIncomingRequests(me.id).length;
       const reqBadge = document.getElementById('navRequestsBadge');
       const mobDot = document.getElementById('mobileRequestsDot');
@@ -3028,6 +3300,7 @@
           <div class="flex flex-col gap-2.5">
             ${others.map(u => {
               const online = isUserOnline(u);
+              const following = isFollowingUser(me.id, u.id);
               return `
                 <div class="glass-subcard rounded-2xl p-2.5 flex items-center justify-between gap-2">
                   <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-center gap-2.5 min-w-0 flex-1 text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
@@ -3042,6 +3315,9 @@
                       </div>
                       <div class="text-[11px] font-body opacity-70 truncate">@${escapeHtml(getUserHandle(u))}</div>
                     </div>
+                  </button>
+                  <button type="button" data-toggle-follow="${escapeHtml(u.id)}" class="liquid-btn ${following ? 'liquid-btn-active' : ''} px-2.5 py-1 text-[10px]">
+                    ${following ? 'Подписан' : 'Подписаться'}
                   </button>
                 </div>
               `;
@@ -3074,11 +3350,27 @@
     }
 
     function renderFeedSection(me) {
-      const effectiveFilter = activeTab === 'saved' ? 'saved' : feedFilter;
+      const effectiveFilter = activeTab === 'saved'
+        ? 'saved'
+        : (activeTab === 'subscriptions' ? 'subscriptions' : feedFilter);
 
-      document.getElementById('avatarHintBanner').classList.toggle('hidden', !!me.avatar || activeTab === 'saved');
+      const followingIds = getFollowingIds(me.id);
+      const friendIds = getFriendIds(me.id);
+
+      document.getElementById('avatarHintBanner').classList.toggle('hidden', !!me.avatar || activeTab === 'saved' || activeTab === 'subscriptions');
       document.getElementById('composerAvatar').innerHTML = renderAvatarMarkup(me, 'w-full h-full text-xs');
-      document.getElementById('postComposerForm').classList.toggle('hidden', activeTab === 'saved');
+      document.getElementById('postComposerForm').classList.toggle('hidden', activeTab === 'saved' || effectiveFilter === 'subscriptions');
+
+      const subsBanner = document.getElementById('subscriptionsFeedBanner');
+      if (subsBanner) {
+        subsBanner.classList.toggle('hidden', effectiveFilter !== 'subscriptions');
+        const subsDesc = document.getElementById('subscriptionsFeedDesc');
+        if (subsDesc) {
+          subsDesc.textContent = followingIds.size
+            ? `Публикации только тех людей, на которых вы подписаны (${followingIds.size})`
+            : 'Вы пока ни на кого не подписаны — подпишитесь на интересных участников в разделе «Люди»';
+        }
+      }
 
       document.querySelectorAll('[data-feed-filter]').forEach(btn => {
         btn.classList.toggle('liquid-btn-active', btn.getAttribute('data-feed-filter') === effectiveFilter);
@@ -3100,12 +3392,13 @@
         tagBadge.innerHTML = '';
       }
 
-      const friendIds = getFriendIds(me.id);
       const q = searchQuery.trim().toLowerCase();
 
       let filtered = [...postsList].sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
 
-      if (effectiveFilter === 'friends') {
+      if (effectiveFilter === 'subscriptions') {
+        filtered = filtered.filter(p => followingIds.has(p.authorId));
+      } else if (effectiveFilter === 'friends') {
         filtered = filtered.filter(p => p.authorId === me.id || friendIds.has(p.authorId));
       } else if (effectiveFilter === 'saved') {
         filtered = filtered.filter(p => (p.savedBy || []).includes(me.id));
@@ -3124,24 +3417,47 @@
         });
       }
 
+      // Сохраняем черновики комментариев перед обновлением ленты
+      const commentDrafts = {};
+      document.querySelectorAll('[data-comment-form]').forEach(form => {
+        const pid = form.getAttribute('data-comment-form');
+        const val = form.querySelector('input')?.value || '';
+        if (pid && val) commentDrafts[pid] = val;
+      });
+
       const container = document.getElementById('postsContainer');
       if (!filtered.length) {
         container.innerHTML = `
-          <div class="glass-panel rounded-3xl p-8 text-center flex flex-col items-center gap-2 animate-enter">
-            <div class="text-base font-extrabold">${effectiveFilter === 'saved' ? 'Нет сохранённых постов' : 'Лента пока пуста'}</div>
+          <div class="glass-panel rounded-3xl p-8 text-center flex flex-col items-center gap-3 animate-enter">
+            <div class="text-base font-extrabold">${
+              effectiveFilter === 'saved'
+                ? 'Нет сохранённых постов'
+                : effectiveFilter === 'subscriptions'
+                  ? (followingIds.size ? 'В ленте подписок пока нет постов' : 'Вы пока ни на кого не подписаны')
+                  : 'Лента пока пуста'
+            }</div>
             <p class="text-xs font-body opacity-75 max-w-sm">
-              ${effectiveFilter === 'friends'
-                ? 'Добавьте участников в друзья в разделе «Люди», чтобы видеть их публикации здесь.'
-                : effectiveFilter === 'saved'
-                  ? 'Нажмите на значок закладки под любым постом, чтобы сохранить его.'
-                  : 'Опубликуйте первую запись в Prism — она сразу появится у всех участников.'}
+              ${effectiveFilter === 'subscriptions'
+                ? (followingIds.size
+                    ? 'Люди, на которых вы подписаны, ещё ничего не опубликовали.'
+                    : 'Подпишитесь на интересных участников, и их публикации будут появляться в этой специальной ленте.')
+                : effectiveFilter === 'friends'
+                  ? 'Добавьте участников в друзья в разделе «Люди», чтобы видеть их публикации здесь.'
+                  : effectiveFilter === 'saved'
+                    ? 'Нажмите на значок закладки под любым постом, чтобы сохранить его.'
+                    : 'Опубликуйте первую запись в Prism — она сразу появится у всех участников.'}
             </p>
+            ${effectiveFilter === 'subscriptions' ? `<button type="button" data-nav="people" class="liquid-btn liquid-btn-primary px-4 py-2 text-xs">Найти людей</button>` : ''}
           </div>
         `;
         return;
       }
 
       container.innerHTML = filtered.map(p => renderPostCardHtml(p, me)).join('');
+      Object.entries(commentDrafts).forEach(([pid, val]) => {
+        const inp = document.querySelector(`[data-comment-form="${pid}"] input`);
+        if (inp) inp.value = val;
+      });
       hydrateIdbVideos();
     }
 
@@ -3268,6 +3584,12 @@
                 </div>
               </div>
             </button>
+
+            ${!isMine && !canManagePost ? `
+              <button type="button" data-toggle-follow="${escapeHtml(author.id)}" class="liquid-btn ${isFollowingUser(me.id, author.id) ? 'liquid-btn-active' : ''} px-3 py-1.5 text-[11px] shrink-0">
+                ${isFollowingUser(me.id, author.id) ? 'Вы подписаны' : '+ Подписаться'}
+              </button>
+            ` : ''}
 
             ${canManagePost ? `
               <div class="flex flex-wrap items-center gap-1.5 shrink-0">
@@ -3428,13 +3750,16 @@
     function renderPeopleSection(me) {
       const section = document.getElementById('peopleSection');
       const friendIds = getFriendIds(me.id);
+      const followingIds = getFollowingIds(me.id);
       const incoming = getIncomingRequests(me.id);
       const q = peopleSearchQuery.trim().toLowerCase();
 
-      let list = usersList.filter(u => u.id !== me.id && (!u.privacy?.hideFromSearch || friendIds.has(u.id)));
+      let list = usersList.filter(u => u.id !== me.id && (!u.privacy?.hideFromSearch || friendIds.has(u.id) || followingIds.has(u.id)));
 
       if (peopleFilter === 'online') {
         list = list.filter(isUserOnline);
+      } else if (peopleFilter === 'subscriptions') {
+        list = list.filter(u => followingIds.has(u.id));
       } else if (peopleFilter === 'friends') {
         list = list.filter(u => friendIds.has(u.id));
       } else if (peopleFilter === 'requests') {
@@ -3446,7 +3771,7 @@
         list = list.filter(u => `${u.name} @${getUserHandle(u)} ${u.bio || ''}`.toLowerCase().includes(q));
       }
 
-      list.sort((a, b) => (Number(b.lastSeen) || 0) - (Number(a.lastSeen) || 0));
+      list.sort((a, b) => parseTimestampMs(b.lastSeen) - parseTimestampMs(a.lastSeen));
 
       section.innerHTML = `
         <div class="glass-panel rounded-3xl p-4 sm:p-5 flex flex-col gap-4 animate-enter">
@@ -3462,6 +3787,7 @@
           <div class="flex flex-wrap gap-2">
             <button type="button" data-people-filter="all" class="liquid-btn ${peopleFilter === 'all' ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">Все участники</button>
             <button type="button" data-people-filter="online" class="liquid-btn ${peopleFilter === 'online' ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">Онлайн</button>
+            <button type="button" data-people-filter="subscriptions" class="liquid-btn ${peopleFilter === 'subscriptions' ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">Мои подписки (${followingIds.size})</button>
             <button type="button" data-people-filter="friends" class="liquid-btn ${peopleFilter === 'friends' ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">Друзья (${friendIds.size})</button>
             <button type="button" data-people-filter="requests" class="liquid-btn ${peopleFilter === 'requests' ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">Входящие заявки (${incoming.length})</button>
           </div>
@@ -3471,6 +3797,8 @@
           <div class="flex flex-col gap-3">
             ${list.map(u => {
               const rel = getRelationStatus(me.id, u.id);
+              const following = followingIds.has(u.id);
+              const followersCount = getFollowerIds(u.id).size;
               const online = isUserOnline(u);
               let actionButtons = '';
               if (rel.state === 'friends') {
@@ -3483,7 +3811,7 @@
                   <button type="button" data-fr-cancel="${escapeHtml(rel.record.id)}" class="liquid-btn liquid-btn-danger px-3.5 py-1.5 text-xs">Отклонить</button>
                 `;
               } else {
-                actionButtons = `<button type="button" data-fr-add="${escapeHtml(u.id)}" class="liquid-btn liquid-btn-primary px-3.5 py-1.5 text-xs">Добавить в друзья</button>`;
+                actionButtons = `<button type="button" data-fr-add="${escapeHtml(u.id)}" class="liquid-btn px-3.5 py-1.5 text-xs">В друзья</button>`;
               }
 
               return `
@@ -3499,13 +3827,16 @@
                           <span class="truncate">${escapeHtml(u.name)}</span>
                           ${renderVerifiedBadge(u, 'w-4 h-4')}
                         </div>
-                        <div class="text-xs font-body opacity-70 truncate">@${escapeHtml(getUserHandle(u))} · ${online ? 'онлайн' : 'был(а) ' + formatRelativeTime(u.lastSeen)}</div>
+                        <div class="text-xs font-body opacity-70 truncate">@${escapeHtml(getUserHandle(u))} · ${online ? 'онлайн' : 'был(а) ' + formatRelativeTime(u.lastSeen)} · подписчиков: ${followersCount}</div>
                         ${u.bio ? `<p class="text-xs font-body opacity-85 mt-1.5 safe-text">${escapeHtml(u.bio)}</p>` : ''}
                       </div>
                     </button>
                   </div>
 
                   <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-white/10">
+                    <button type="button" data-toggle-follow="${escapeHtml(u.id)}" class="liquid-btn ${following ? 'liquid-btn-active' : 'liquid-btn-primary'} px-3.5 py-1.5 text-xs">
+                      ${following ? 'Вы подписаны' : 'Подписаться'}
+                    </button>
                     ${actionButtons}
                     <button type="button" data-view-profile="${escapeHtml(u.id)}" class="liquid-btn px-3.5 py-1.5 text-xs">Профиль</button>
                   </div>
@@ -3517,11 +3848,13 @@
           <div class="glass-panel rounded-3xl p-8 text-center flex flex-col items-center gap-2 animate-enter">
             <div class="text-base font-extrabold">Участников не найдено</div>
             <p class="text-xs font-body opacity-75">
-              ${peopleFilter === 'requests'
-                ? 'Новых входящих заявок в друзья пока нет.'
-                : peopleFilter === 'friends'
-                  ? 'У вас пока нет добавленных друзей.'
-                  : 'Когда зарегистрируются другие участники, они появятся в этом списке.'}
+              ${peopleFilter === 'subscriptions'
+                ? 'Вы пока ни на кого не подписаны.'
+                : peopleFilter === 'requests'
+                  ? 'Новых входящих заявок в друзья пока нет.'
+                  : peopleFilter === 'friends'
+                    ? 'У вас пока нет добавленных друзей.'
+                    : 'Когда зарегистрируются другие участники, они появятся в этом списке.'}
             </p>
           </div>
         `}
@@ -3552,6 +3885,9 @@
           return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
         });
       const friendsCount = getFriendIds(target.id).size;
+      const followersCount = getFollowerIds(target.id).size;
+      const followingCount = getFollowingIds(target.id).size;
+      const followingTarget = !isOwn && isFollowingUser(me.id, target.id);
       const online = isUserOnline(target);
       const rel = getRelationStatus(me.id, target.id);
 
@@ -3606,6 +3942,9 @@
                   ${target.avatar ? `<button type="button" id="profileRemoveAvatarBtn" class="liquid-btn liquid-btn-danger px-3.5 py-2 text-xs">Убрать фото</button>` : ''}
                   <button type="button" id="profileEditSettingsBtn" class="liquid-btn px-4 py-2 text-xs">Редактировать</button>
                 ` : `
+                  <button type="button" data-toggle-follow="${escapeHtml(target.id)}" class="liquid-btn ${followingTarget ? 'liquid-btn-active' : 'liquid-btn-primary'} px-4 py-2 text-xs">
+                    ${followingTarget ? 'Вы подписаны' : 'Подписаться'}
+                  </button>
                   ${relationBtns}
                   ${isUserOfficialAdmin(me) && getUserHandle(target).toLowerCase() !== 'markoblax' ? `
                     <button type="button" data-toggle-verify="${escapeHtml(target.id)}" class="liquid-btn ${isUserVerified(target) ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">
@@ -3656,18 +3995,22 @@
               </div>
             ` : ''}
 
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-2 border-t border-white/15">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-white/15">
               <div class="glass-subcard rounded-2xl p-3 text-center">
                 <div class="text-lg font-extrabold">${userPosts.length}</div>
                 <div class="text-[11px] font-body opacity-70">Публикаций</div>
               </div>
               <div class="glass-subcard rounded-2xl p-3 text-center">
+                <div class="text-lg font-extrabold">${followersCount}</div>
+                <div class="text-[11px] font-body opacity-70">Подписчиков</div>
+              </div>
+              <div class="glass-subcard rounded-2xl p-3 text-center">
+                <div class="text-lg font-extrabold">${followingCount}</div>
+                <div class="text-[11px] font-body opacity-70">Подписок</div>
+              </div>
+              <div class="glass-subcard rounded-2xl p-3 text-center">
                 <div class="text-lg font-extrabold">${friendsCount}</div>
                 <div class="text-[11px] font-body opacity-70">Друзей</div>
-              </div>
-              <div class="glass-subcard rounded-2xl p-3 text-center col-span-2 sm:col-span-1">
-                <div class="text-sm font-bold pt-0.5">${new Date(target.createdAt).toLocaleDateString('ru-RU')}</div>
-                <div class="text-[11px] font-body opacity-70">В Prism с</div>
               </div>
             </div>
           </div>
@@ -3761,7 +4104,7 @@
 
           <div class="flex flex-wrap gap-2">
             <button type="button" data-set-tab="profile" class="liquid-btn ${settingsSubTab === 'profile' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Профиль</button>
-            <button type="button" data-set-tab="appearance" class="liquid-btn ${settingsSubTab === 'appearance' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Стили</button>
+            <button type="button" data-set-tab="appearance" class="liquid-btn ${settingsSubTab === 'appearance' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Стили и темы</button>
             <button type="button" data-set-tab="language" class="liquid-btn ${settingsSubTab === 'language' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Перевод постов</button>
             <button type="button" data-set-tab="early" class="liquid-btn ${settingsSubTab === 'early' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Ранний доступ</button>
             <button type="button" data-set-tab="privacy" class="liquid-btn ${settingsSubTab === 'privacy' ? 'liquid-btn-active' : ''} px-3.5 py-2 text-xs">Приватность</button>
@@ -3819,10 +4162,26 @@
 
           ${settingsSubTab === 'appearance' ? `
             <div class="flex flex-col gap-5 pt-1">
+              <div class="flex flex-col gap-2.5">
+                <div class="text-xs font-bold uppercase tracking-wider opacity-75">Базовые темы оформления</div>
+                <div class="grid grid-cols-3 gap-2.5">
+                  ${Object.entries(BASIC_THEMES).map(([key, th]) => {
+                    const swatchBg = key === 'white' ? '#ffffff' : (key === 'gray' ? '#64748b' : '#09090b');
+                    const activeBasic = BASIC_THEMES[appearance.theme] ? appearance.theme : (!GRADIENT_THEMES[appearance.theme] ? 'black' : '');
+                    const isSelected = activeBasic === key;
+                    return `
+                      <button type="button" data-basic-theme="${key}" class="liquid-btn ${isSelected ? 'liquid-btn-active' : ''} py-2.5 px-3 text-xs justify-start">
+                        <span class="w-5 h-5 rounded-full shrink-0 border border-white/40" style="background:${swatchBg}"></span>
+                        <span class="truncate">${th.name}</span>
+                      </button>`;
+                  }).join('')}
+                </div>
+              </div>
+
               <div class="glass-subcard rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
                 <div class="min-w-0 flex-1">
-                  <div class="text-xs font-bold">Темы оформления (Чёрная, Белая, Серая)</div>
-                  <div class="text-[11px] font-body opacity-70 mt-0.5">Переключение тем находится в разделе «Ранний доступ» и открыто для аккаунтов с галочкой.</div>
+                  <div class="text-xs font-bold">Градиентные и цветные темы (${Object.keys(GRADIENT_THEMES).length} стилей)</div>
+                  <div class="text-[11px] font-body opacity-70 mt-0.5">Коллекция градиентных тем доступна в разделе «Ранний доступ» для аккаунтов с галочкой.</div>
                 </div>
                 <button type="button" data-set-tab="early" class="liquid-btn px-3.5 py-1.5 text-xs">Открыть Ранний доступ</button>
               </div>
@@ -3995,7 +4354,7 @@
                 ${EARLY_FEATURES_CATALOG.map(feat => {
                   const enabled = hasEarlyFeature(user, feat.id);
                   const isThemesFeat = feat.id === 'customThemes';
-                  const activeTheme = (isVerified && enabled && THEME_PRESETS[appearance.theme]) ? appearance.theme : 'black';
+                  const activeGradTheme = (isVerified && enabled && GRADIENT_THEMES[appearance.theme]) ? appearance.theme : '';
                   return `
                     <div class="rounded-2xl glass-subcard p-4 flex flex-col gap-3 ${isVerified ? '' : 'opacity-60'}">
                       <label class="flex items-center justify-between gap-3 ${isVerified ? 'cursor-pointer' : 'cursor-not-allowed'}">
@@ -4009,17 +4368,15 @@
                         <input type="checkbox" data-early-toggle="${escapeHtml(feat.id)}" ${enabled ? 'checked' : ''} ${isVerified ? '' : 'disabled'} class="w-5 h-5 accent-fuchsia-500 shrink-0" />
                       </label>
                       ${isThemesFeat ? `
-                        <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10">
-                          ${Object.entries(THEME_PRESETS).map(([key, th]) => {
-                            const swatchBg = key === 'white' ? '#ffffff' : (key === 'gray' ? '#64748b' : '#09090b');
-                            return `
-                              <button type="button" data-theme-preset="${key}" ${isVerified && enabled ? '' : 'disabled'} class="liquid-btn ${activeTheme === key ? 'liquid-btn-active' : ''} py-2.5 px-3 text-xs justify-start">
-                                <span class="w-4 h-4 rounded-full shrink-0 border border-white/40" style="background:${swatchBg}"></span>
-                                <span class="truncate">${th.name}</span>
-                              </button>`;
-                          }).join('')}
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2 border-t border-white/10">
+                          ${Object.entries(GRADIENT_THEMES).map(([key, th]) => `
+                            <button type="button" data-theme-preset="${key}" ${isVerified && enabled ? '' : 'disabled'} class="liquid-btn ${activeGradTheme === key ? 'liquid-btn-active' : ''} py-2 px-3 text-xs justify-start">
+                              <span class="w-4 h-4 rounded-full shrink-0 border border-white/40" style="background:linear-gradient(135deg, ${th.o1}, ${th.o3}, ${th.o2})"></span>
+                              <span class="truncate">${th.name}</span>
+                            </button>
+                          `).join('')}
                         </div>
-                        ${isVerified && !enabled ? `<div class="text-[11px] font-body opacity-65">Включите переключатель выше, чтобы выбрать чёрную, белую или серую тему.</div>` : ''}
+                        ${isVerified && !enabled ? `<div class="text-[11px] font-body opacity-65">Включите переключатель выше, чтобы выбирать из ${Object.keys(GRADIENT_THEMES).length} градиентных тем.</div>` : ''}
                       ` : ''}
                     </div>
                   `;
@@ -4183,10 +4540,11 @@ service cloud.firestore {
   match /databases/{database}/documents {
     match /artifacts/{appId}/public/data/prism_users/{uid} {
       allow read: if request.auth != null;
-      allow create, update: if request.auth != null
-        && request.resource.data.keys().hasOnly(['id','name','username','emailHash','emailMasked','hasEmail','authProvider','googleUid','color','avatar','banner','bannerType','bio','verified','isAdmin','banned','banReason','muted','forceLogoutAt','pinnedPostId','customStatus','earlyFeatures','createdAt','lastSeen','privacy','deleted'])
+      allow create: if request.auth != null
         && !('passwordHash' in request.resource.data)
         && !('email' in request.resource.data);
+      allow update: if request.auth != null
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['passwordHash', 'email']);
       allow delete: if request.auth != null;
     }
     match /artifacts/{appId}/public/data/prism_auth_vault/{uid} {
@@ -4341,6 +4699,16 @@ service cloud.firestore {
       }
 
       if (settingsSubTab === 'appearance') {
+        section.querySelectorAll('[data-basic-theme]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const nextTheme = btn.getAttribute('data-basic-theme');
+            if (!BASIC_THEMES[nextTheme]) return;
+            appearance.theme = nextTheme;
+            appearance.basicTheme = nextTheme;
+            saveAppearance();
+            renderSettingsSection();
+          });
+        });
 
         section.querySelectorAll('[data-glass-style]').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -4457,21 +4825,31 @@ service cloud.firestore {
           chk.addEventListener('change', async () => {
             const featId = chk.getAttribute('data-early-toggle');
             const nextEarly = { ...(user.earlyFeatures || {}), [featId]: chk.checked };
-            await dbUpdate('prism_users', user.id, { earlyFeatures: nextEarly });
-            applyAppearance();
-            renderSettingsSection();
-            showToast(chk.checked ? 'Ранняя функция включена!' : 'Ранняя функция выключена.', 'success');
+            try {
+              await dbUpdate('prism_users', user._docId || user.id, { earlyFeatures: nextEarly });
+              if (featId === 'customThemes' && !chk.checked && GRADIENT_THEMES[appearance.theme]) {
+                appearance.theme = BASIC_THEMES[appearance.basicTheme] ? appearance.basicTheme : 'black';
+                saveAppearance();
+              } else {
+                applyAppearance();
+              }
+              renderSettingsSection();
+              showToast(chk.checked ? 'Ранняя функция включена!' : 'Ранняя функция выключена.', 'success');
+            } catch (err) {
+              chk.checked = !chk.checked;
+              showToast('Не удалось сохранить настройку в облаке. Проверьте правила Firestore.', 'error');
+            }
           });
         });
 
         section.querySelectorAll('[data-theme-preset]').forEach(btn => {
           btn.addEventListener('click', () => {
             if (!isUserVerified(user) || !hasEarlyFeature(user, 'customThemes')) {
-              showToast('Включите функцию «Темы оформления» в Раннем доступе.', 'error');
+              showToast('Включите переключатель «Градиентные темы оформления» выше.', 'error');
               return;
             }
             const nextTheme = btn.getAttribute('data-theme-preset');
-            if (!THEME_PRESETS[nextTheme]) return;
+            if (!GRADIENT_THEMES[nextTheme]) return;
             appearance.theme = nextTheme;
             saveAppearance();
             renderSettingsSection();
@@ -4497,15 +4875,25 @@ service cloud.firestore {
           saveAppearance();
         });
 
-        document.getElementById('savePrivacyBtn')?.addEventListener('click', async () => {
+        const persistPrivacy = async (notify = true) => {
           const nextPriv = {
             showOnline: document.getElementById('privShowOnline').checked,
             hideFromSearch: document.getElementById('privHideSearch').checked,
             friendRequests: document.getElementById('privFriendReq').value
           };
-          await dbUpdate('prism_users', user.id, { privacy: nextPriv });
-          showToast('Настройки приватности сохранены.', 'success');
-        });
+          try {
+            await dbUpdate('prism_users', user._docId || user.id, { privacy: nextPriv });
+            renderSidebarAndMobile(getCurrentUser());
+            if (notify) showToast('Настройки приватности сохранены.', 'success');
+          } catch (err) {
+            showToast('Не удалось сохранить приватность в облаке.', 'error');
+          }
+        };
+
+        document.getElementById('privShowOnline')?.addEventListener('change', () => persistPrivacy(true));
+        document.getElementById('privHideSearch')?.addEventListener('change', () => persistPrivacy(true));
+        document.getElementById('privFriendReq')?.addEventListener('change', () => persistPrivacy(true));
+        document.getElementById('savePrivacyBtn')?.addEventListener('click', () => persistPrivacy(true));
       }
 
       if (settingsSubTab === 'security') {
@@ -4936,10 +5324,34 @@ service cloud.firestore {
 
       document.querySelectorAll('[data-feed-filter]').forEach(btn => {
         btn.addEventListener('click', () => {
-          feedFilter = btn.getAttribute('data-feed-filter');
-          if (activeTab === 'saved') activeTab = 'feed';
+          const nextFilter = btn.getAttribute('data-feed-filter');
+          feedFilter = nextFilter;
+          if (nextFilter === 'subscriptions') {
+            activeTab = 'subscriptions';
+          } else if (nextFilter === 'saved') {
+            activeTab = 'saved';
+          } else {
+            activeTab = 'feed';
+          }
           renderAll();
         });
+      });
+
+      document.getElementById('subsManagePeopleBtn')?.addEventListener('click', () => {
+        peopleFilter = 'subscriptions';
+        switchTab('people');
+      });
+
+      document.getElementById('postsContainer')?.addEventListener('focusout', () => {
+        if (deferredFeedRefresh) {
+          setTimeout(() => {
+            if (deferredFeedRefresh && !isUserEditingFieldInside('postsContainer')) {
+              deferredFeedRefresh = false;
+              const me = getCurrentUser();
+              if (me) renderFeedSection(me);
+            }
+          }, 150);
+        }
       });
 
       document.getElementById('feedSearchInput').addEventListener('input', (e) => {
@@ -5256,6 +5668,27 @@ service cloud.firestore {
         const me = getCurrentUser();
         if (!me) return;
 
+        const dynNavBtn = e.target.closest('main [data-nav]');
+        if (dynNavBtn) {
+          const targetNav = dynNavBtn.getAttribute('data-nav');
+          if (targetNav === 'profile') viewingUserId = currentAccountId;
+          switchTab(targetNav);
+          return;
+        }
+
+        const followBtn = e.target.closest('[data-toggle-follow]');
+        if (followBtn) {
+          const rl = PrismShield.check('friend');
+          if (!rl.ok) { showToast(rl.message, 'error'); return; }
+          const targetId = followBtn.getAttribute('data-toggle-follow');
+          try {
+            await toggleFollowUser(targetId);
+          } catch (err) {
+            showToast('Не удалось обновить подписку.', 'error');
+          }
+          return;
+        }
+
         const viewBtn = e.target.closest('[data-view-profile]');
         if (viewBtn) {
           viewingUserId = viewBtn.getAttribute('data-view-profile');
@@ -5289,7 +5722,8 @@ service cloud.firestore {
           const likes = new Set(post.likes || []);
           if (likes.has(me.id)) likes.delete(me.id);
           else likes.add(me.id);
-          await dbUpdate('prism_posts', pid, { likes: Array.from(likes) });
+          await dbUpdate('prism_posts', post._docId || pid, { likes: Array.from(likes) });
+          renderAll();
           return;
         }
 
@@ -5301,7 +5735,8 @@ service cloud.firestore {
           const savedBy = new Set(post.savedBy || []);
           if (savedBy.has(me.id)) savedBy.delete(me.id);
           else savedBy.add(me.id);
-          await dbUpdate('prism_posts', pid, { savedBy: Array.from(savedBy) });
+          await dbUpdate('prism_posts', post._docId || pid, { savedBy: Array.from(savedBy) });
+          renderAll();
           return;
         }
 
@@ -5361,7 +5796,8 @@ service cloud.firestore {
           if (set.size > 0) nextReactions[emoji] = Array.from(set);
           else delete nextReactions[emoji];
           openReactionPickerPostId = null;
-          await dbUpdate('prism_posts', pid, { reactions: nextReactions });
+          await dbUpdate('prism_posts', post._docId || pid, { reactions: nextReactions });
+          renderAll();
           return;
         }
 
@@ -5432,8 +5868,13 @@ service cloud.firestore {
           const targetUser = getUserById(targetId);
           if (!targetUser || getUserHandle(targetUser).toLowerCase() === 'markoblax') return;
           const nextVer = !isUserVerified(targetUser);
-          await dbUpdate('prism_users', targetId, { verified: nextVer });
-          showToast(nextVer ? `Выдана официальная галочка: ${targetUser.name}` : `Галочка снята: ${targetUser.name}`, 'success');
+          try {
+            await dbUpdate('prism_users', targetUser._docId || targetId, { verified: nextVer });
+            renderAll();
+            showToast(nextVer ? `Выдана официальная галочка: ${targetUser.name}` : `Галочка снята: ${targetUser.name}`, 'success');
+          } catch (err) {
+            showToast('Не удалось обновить статус в облаке.', 'error');
+          }
           return;
         }
 
@@ -5455,8 +5896,13 @@ service cloud.firestore {
           const targetUser = getUserById(targetId);
           if (!targetUser || getUserHandle(targetUser).toLowerCase() === 'markoblax') return;
           const nextMuted = !targetUser.muted;
-          await dbUpdate('prism_users', targetId, { muted: nextMuted });
-          showToast(nextMuted ? `Выдан мут пользователю ${targetUser.name}` : `Мут снят с ${targetUser.name}`, 'success');
+          try {
+            await dbUpdate('prism_users', targetUser._docId || targetId, { muted: nextMuted });
+            renderAll();
+            showToast(nextMuted ? `Выдан мут пользователю ${targetUser.name}` : `Мут снят с ${targetUser.name}`, 'success');
+          } catch (err) {
+            showToast('Не удалось обновить мут в облаке.', 'error');
+          }
           return;
         }
 
@@ -5467,8 +5913,13 @@ service cloud.firestore {
           const targetUser = getUserById(targetId);
           if (!targetUser || getUserHandle(targetUser).toLowerCase() === 'markoblax') return;
           if (targetUser.banned) {
-            await dbUpdate('prism_users', targetId, { banned: false, banReason: '' });
-            showToast(`Пользователь ${targetUser.name} разблокирован.`, 'success');
+            try {
+              await dbUpdate('prism_users', targetUser._docId || targetId, { banned: false, banReason: '' });
+              renderAll();
+              showToast(`Пользователь ${targetUser.name} разблокирован.`, 'success');
+            } catch (err) {
+              showToast('Не удалось разблокировать пользователя в облаке.', 'error');
+            }
           } else {
             banningUserId = targetId;
             document.getElementById('banUserTargetLabel').textContent = `Аккаунт: ${targetUser.name} (@${getUserHandle(targetUser)})`;
@@ -5541,9 +5992,17 @@ service cloud.firestore {
         const delPostBtn = e.target.closest('[data-delete-post]');
         if (delPostBtn) {
           const pid = delPostBtn.getAttribute('data-delete-post');
-          openConfirm('Удалить публикацию?', 'Пост и все комментарии к нему будут удалены безвозвратно.', async () => {
-            await dbDelete('prism_posts', pid);
-            showToast('Пост удалён.', 'info');
+          const post = postsList.find(p => p.id === pid);
+          if (!post || (post.authorId !== me.id && !isUserOfficialAdmin(me))) return;
+          const postDocId = post._docId || post.id;
+          openConfirm('Удалить публикацию?', 'Пост и все комментарии к нему будут удалены для всех участников безвозвратно.', async () => {
+            try {
+              await dbDelete('prism_posts', pid, postDocId);
+              showToast('Пост удалён для всех.', 'success');
+            } catch (err) {
+              console.error('Delete post cloud error:', err);
+              showToast('Не удалось удалить пост в облаке — проверьте правила Firestore и подключение.', 'error');
+            }
           });
           return;
         }
@@ -5553,8 +6012,18 @@ service cloud.firestore {
           const [pid, cid] = delCmtBtn.getAttribute('data-del-comment').split('::');
           const post = postsList.find(p => p.id === pid);
           if (!post) return;
+          const cmt = (post.comments || []).find(c => c.id === cid);
+          if (!cmt) return;
+          if (cmt.authorId !== me.id && post.authorId !== me.id && !isUserOfficialAdmin(me)) return;
           const next = (post.comments || []).filter(c => c.id !== cid);
-          await dbUpdate('prism_posts', pid, { comments: next });
+          try {
+            await dbUpdate('prism_posts', post._docId || pid, { comments: next });
+            renderAll();
+            showToast('Комментарий удалён для всех.', 'info');
+          } catch (err) {
+            console.error('Delete comment cloud error:', err);
+            showToast('Не удалось удалить комментарий в облаке.', 'error');
+          }
           return;
         }
 
@@ -5689,14 +6158,14 @@ service cloud.firestore {
         broadcastChannel = new BroadcastChannel('prism_sync');
         broadcastChannel.onmessage = () => {
           syncFromLocalStorage();
-          if (getCurrentUser()) renderAll();
+          if (getCurrentUser()) renderAll({ fromSnapshot: true });
         };
       }
 
       window.addEventListener('storage', (e) => {
         if (e.key && Object.values(CORE_KEYS).includes(e.key)) {
           syncFromLocalStorage();
-          if (getCurrentUser()) renderAll();
+          if (getCurrentUser()) renderAll({ fromSnapshot: true });
         }
       });
 
@@ -5744,7 +6213,28 @@ service cloud.firestore {
         writeJsonLS(CORE_KEYS.users, safeUsersCache);
         idbSet(CORE_KEYS.users, safeUsersCache);
         trySyncLocalUp();
-        finishInitialLoad();
+
+        const structSig = JSON.stringify(
+          usersList.map(u => ({
+            id: u.id, name: u.name, username: u.username, avatar: u.avatar ? 1 : 0,
+            bio: u.bio, verified: !!u.verified, banned: !!u.banned, muted: !!u.muted,
+            forceLogoutAt: Number(u.forceLogoutAt) || 0, pinnedPostId: u.pinnedPostId || '',
+            customStatus: u.customStatus || '', earlyFeatures: u.earlyFeatures || {},
+            privacy: u.privacy || {}
+          }))
+        );
+        const onlyHeartbeatChanged = initialDataLoaded && (structSig === lastUsersStructuralSig);
+        lastUsersStructuralSig = structSig;
+
+        if (onlyHeartbeatChanged) {
+          const meNow = getCurrentUser();
+          if (meNow) {
+            renderSidebarAndMobile(meNow);
+            renderRightColumn(meNow);
+          }
+        } else {
+          finishInitialLoad();
+        }
       }, (err) => {
         activateLocalFallback(formatFirebaseError(err));
       });
@@ -5758,7 +6248,7 @@ service cloud.firestore {
         writeJsonLS(CORE_KEYS.posts, postsList);
         idbSet(CORE_KEYS.posts, postsList);
         trySyncLocalUp();
-        if (getCurrentUser()) renderAll();
+        if (getCurrentUser()) renderAll({ fromSnapshot: true });
       }, () => {});
 
       onSnapshot(collection(db, 'artifacts', appId, 'public', 'data', 'prism_friendships'), (snap) => {
@@ -5770,7 +6260,7 @@ service cloud.firestore {
         writeJsonLS(CORE_KEYS.friendships, friendshipsList);
         idbSet(CORE_KEYS.friendships, friendshipsList);
         trySyncLocalUp();
-        if (getCurrentUser()) renderAll();
+        if (getCurrentUser()) renderAll({ fromSnapshot: true });
       }, () => {});
     }
 
