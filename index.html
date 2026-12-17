@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" id="themeColorMeta" content="#050507" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -12,10 +12,10 @@
   <meta name="format-detection" content="telephone=no" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://www.gstatic.com https://apis.google.com https://accounts.google.com https://*.firebaseapp.com https://challenges.cloudflare.com; worker-src 'self' blob:; manifest-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https://*.googleapis.com wss://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://*.gstatic.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.mymemory.translated.net https://translate.googleapis.com https://challenges.cloudflare.com; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob:; script-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://www.gstatic.com https://apis.google.com https://accounts.google.com https://*.firebaseapp.com https://challenges.cloudflare.com; worker-src 'self' blob:; manifest-src 'self' data: blob:; style-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' data: blob: https://*.googleapis.com wss://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://*.gstatic.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.mymemory.translated.net https://translate.googleapis.com https://challenges.cloudflare.com; frame-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' https://*.firebaseapp.com https://accounts.google.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; child-src https://gc.kis.v2.scr.kaspersky-labs.com wss://gc.kis.v2.scr.kaspersky-labs.com 'self' https: data: blob:;" />
   <title>Prism</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='26,12 26,52 44,36 44,36 72,52 57,28' fill='%23665bff'/%3E%3Cpolygon points='26,52 44,36 44,88 26,88' fill='%231a368a'/%3E%3Cpolygon points='57,28 92,48 74,60 64,49' fill='%23f43f97'/%3E%3Cpolygon points='44,62 64,49 74,60 56,73' fill='%23f59e0b'/%3E%3C/svg%3E" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Mprt88ZeU0aIpFAF-FAuGLTGSVmhvu7qNo9XOSvI304dYK355w8DR1foEirn5qYXI6e7Jw8dkfqzkqTaPY28jVIIWyujz0neTidV6dt_m5xMp0HkHrnKVU3lGM7yErD20eSFIvRuZ6L4q6hm_oCLJhTfmjsxVjgAeue5-MRnH9b8mLbnW7Fk04Lx0cL2lCaDKcgY5L_PEAkJXZGy8XTT_H2IcIwR0H8koakx5HQqDj9pdqeOUhmuhxWH2OOuJlMZ_EB36aZv6KNqTsqCqPu_dQmfbVw7KFLIoEtfsoa8yKu6GfbeFsEd4G16T3dkqMgU1ZmNJgijLsaEk8X0BWKwaw" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -58,19 +58,25 @@
     html {
       margin: 0;
       padding: 0;
+      width: 100%;
+      max-width: 100%;
       min-height: 100%;
       background-color: var(--bg-base);
       font-size: calc(16px * var(--font-scale));
+      overflow-x: clip;
     }
 
     body {
       margin: 0;
       padding: 0;
+      width: 100%;
+      max-width: 100%;
       min-height: 100%;
+      min-height: 100dvh;
       font-family: 'Syne', 'Manrope', system-ui, -apple-system, sans-serif;
       color: var(--text-main);
       background: transparent;
-      overflow-x: hidden;
+      overflow-x: clip;
       position: relative;
     }
 
@@ -110,7 +116,10 @@
     /* Анимированный фон с многослойными градиентами и жидкими сферами */
     .prism-bg {
       position: fixed;
-      inset: 0;
+      top: -80px;
+      right: -30px;
+      bottom: -80px;
+      left: -30px;
       z-index: 0;
       overflow: hidden;
       pointer-events: none;
@@ -209,6 +218,8 @@
 
     /* Стеклянные поверхности (Liquid Glass) */
     .glass-panel {
+      min-width: 0;
+      max-width: 100%;
       border-radius: var(--radius-card);
       background: linear-gradient(
         145deg,
@@ -307,6 +318,8 @@
     }
 
     .glass-subcard {
+      min-width: 0;
+      max-width: 100%;
       background: rgba(var(--surface-rgb), calc(var(--glass-opacity) * 0.72));
       border: 1px solid var(--border-soft);
       backdrop-filter: blur(calc(var(--glass-blur) * 0.65)) saturate(140%);
@@ -578,42 +591,73 @@
       scrollbar-width: none;
     }
 
-    .mobile-safe-header {
-      padding-top: max(0.6rem, var(--sat));
+    /* Бесшовная верхняя шапка без чёрной полосы сверху */
+    .mobile-app-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      width: 100%;
+      padding-top: var(--sat);
+      background: linear-gradient(
+        180deg,
+        rgba(var(--surface-rgb), calc(var(--glass-opacity) + 0.08)) 0%,
+        rgba(var(--surface-rgb), calc(var(--glass-opacity) * 0.72)) 100%
+      );
+      backdrop-filter: blur(22px) saturate(175%);
+      -webkit-backdrop-filter: blur(22px) saturate(175%);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+    }
+
+    body.theme-light .mobile-app-header {
+      background: rgba(255, 255, 255, 0.78);
     }
 
     .mobile-safe-nav {
-      padding-bottom: max(0.6rem, var(--sab));
+      padding-bottom: max(0.5rem, var(--sab));
     }
 
     .mobile-tab-btn {
-      display: flex;
+      display: flex !important;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 2px;
-      padding: 0.42rem 0.25rem;
-      border-radius: 1.15rem;
-      font-size: 10px;
-      line-height: 1.1;
+      padding: 0.36rem 0.12rem !important;
+      border-radius: 1rem !important;
+      font-family: 'Manrope', system-ui, sans-serif !important;
+      font-size: 9.5px !important;
+      line-height: 1.15;
       font-weight: 700;
-      min-height: 48px;
+      letter-spacing: -0.01em;
+      min-height: 46px;
       flex: 1 1 0%;
-      min-width: 0;
+      flex-shrink: 1 !important;
+      min-width: 0 !important;
+      max-width: 100%;
+      overflow: hidden;
+    }
+
+    .mobile-tab-btn span {
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      display: block;
     }
 
     .mobile-fab {
       position: fixed;
-      right: 1rem;
-      bottom: calc(5.2rem + var(--sab));
+      right: 0.9rem;
+      bottom: calc(4.8rem + var(--sab));
       z-index: 35;
-      width: 56px;
-      height: 56px;
+      width: 52px;
+      height: 52px;
       border-radius: 9999px;
-      padding: 0;
+      padding: 0 !important;
       box-shadow:
-        0 14px 32px rgba(99, 91, 255, 0.48),
-        0 6px 16px rgba(0, 0, 0, 0.35),
+        0 12px 28px rgba(99, 91, 255, 0.45),
+        0 4px 14px rgba(0, 0, 0, 0.32),
         inset 0 1.5px 1px rgba(255, 255, 255, 0.72);
     }
 
@@ -642,6 +686,7 @@
     }
 
     #ptrIndicator {
+      display: none;
       position: fixed;
       top: calc(var(--sat) + 0.5rem);
       left: 50%;
@@ -653,24 +698,259 @@
     }
 
     #ptrIndicator.ptr-visible {
+      display: flex;
       opacity: 1;
     }
 
+    /* =========================================================
+       ЗАЩИТА ШАПКИ ПОСТОВ ОТ НАЛОЖЕНИЯ НИКОВ И КНОПОК
+       ========================================================= */
+    .post-card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 0.65rem;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .post-card-author-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex: 1 1 180px;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      color: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .post-card-author-meta {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      flex: 1 1 0%;
+      overflow: hidden;
+    }
+
+    .post-card-name-row {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+    }
+
+    .post-card-name-row > span:first-child {
+      display: block;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .post-card-handle-row {
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .post-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    @media (max-width: 639px) {
+      .post-card-header.has-manage-actions .post-card-author-btn {
+        flex: 1 1 100%;
+        width: 100%;
+      }
+      .post-card-header.has-manage-actions .post-card-actions {
+        width: 100%;
+        padding-top: 0.1rem;
+      }
+      .post-card-actions .liquid-btn {
+        padding: 0.34rem 0.68rem !important;
+        font-size: 11px !important;
+      }
+    }
+
+    /* =========================================================
+       СЕТКА РЕАКЦИЙ (РАСШИРЕННЫЙ НАБОР)
+       ========================================================= */
+    .reaction-picker-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.35rem;
+    }
+    @media (min-width: 420px) {
+      .reaction-picker-grid {
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+      }
+    }
+    .reaction-emoji-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      border-radius: 0.75rem;
+      font-size: 1.15rem;
+      line-height: 1;
+      border: 1px solid transparent;
+      background: rgba(var(--surface-rgb), 0.08);
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .reaction-emoji-btn:hover {
+      background: rgba(var(--surface-rgb), 0.18);
+      transform: scale(1.12);
+    }
+    .reaction-emoji-btn:active {
+      transform: scale(0.92);
+    }
+    .reaction-emoji-btn.active {
+      background: linear-gradient(135deg, rgba(99, 91, 255, 0.78), rgba(244, 63, 151, 0.72));
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* =========================================================
+       ЧАТЫ И ЛИЧНЫЕ ПЕРЕПИСКИ
+       ========================================================= */
+    .chat-shell {
+      height: calc(100dvh - 8.2rem - var(--sab));
+      min-height: 430px;
+      max-height: 760px;
+    }
+    @media (min-width: 1024px) {
+      .chat-shell {
+        height: calc(100dvh - 3.5rem);
+        min-height: 540px;
+        max-height: 820px;
+      }
+    }
+    .chat-bubble-out {
+      background: linear-gradient(135deg, rgba(99, 91, 255, 0.82), rgba(244, 63, 151, 0.74));
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 1.15rem 1.15rem 0.35rem 1.15rem;
+      box-shadow: 0 6px 18px rgba(99, 91, 255, 0.24);
+    }
+    .chat-bubble-in {
+      background: rgba(var(--surface-rgb), calc(var(--glass-opacity) + 0.05));
+      border: 1px solid var(--border-soft);
+      border-radius: 1.15rem 1.15rem 1.15rem 0.35rem;
+    }
+    body.theme-light .chat-bubble-in {
+      background: rgba(255, 255, 255, 0.82);
+      border-color: rgba(15, 23, 42, 0.12);
+    }
+    .chat-msg-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(var(--surface-rgb), 0.1);
+      color: inherit;
+      font-size: 11px;
+      cursor: pointer;
+      opacity: 0.78;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .chat-msg-action:hover {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+
     @media (max-width: 1023px) {
+      /* На телефоне используем компактный Manrope для текста и кнопок,
+         а Syne оставляем для заголовков и логотипа — ничего не разъезжается */
+      body:not(.font-mode-syne) {
+        font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      }
+
+      body:not(.font-mode-manrope) h1,
+      body:not(.font-mode-manrope) h2,
+      body:not(.font-mode-manrope) h3,
+      body:not(.font-mode-manrope) .font-syne {
+        font-family: 'Syne', 'Manrope', system-ui, sans-serif;
+      }
+
+      /* Жёсткая защита от горизонтального вылезания любых блоков и текстов */
+      #mainApp,
+      #authScreen,
+      main,
+      section,
+      article,
+      details,
+      form,
+      .glass-panel,
+      .glass-subcard {
+        min-width: 0;
+        max-width: 100%;
+      }
+
+      .liquid-btn {
+        max-width: 100%;
+        min-width: 0;
+        gap: 0.35rem;
+        letter-spacing: 0;
+      }
+
+      /* Кнопки внутри сеток и форм не растягивают экран */
+      .grid > .liquid-btn,
+      form .liquid-btn,
+      .flex-wrap > .liquid-btn {
+        flex-shrink: 1;
+      }
+
+      .cf-turnstile-box {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0.75rem 0.85rem;
+      }
+
+      .cf-turnstile-box > button {
+        min-width: 0;
+        flex: 1 1 160px;
+      }
+
+      .post-card {
+        padding: 0.9rem !important;
+        gap: 0.75rem !important;
+      }
+
       /* Убираем авто-зум Safari iOS при фокусе на поля ввода */
       .glass-input {
         font-size: 16px !important;
+        max-width: 100%;
+        min-width: 0;
       }
 
       #toastContainer {
-        top: calc(var(--sat) + 0.75rem) !important;
+        top: calc(var(--sat) + 0.6rem) !important;
         left: 0.75rem !important;
         right: 0.75rem !important;
         max-width: none !important;
       }
 
       #mainApp {
-        padding-bottom: calc(6.2rem + var(--sab)) !important;
+        padding-bottom: calc(5.6rem + var(--sab)) !important;
       }
 
       #composerSheetBackdrop.mobile-sheet-open {
@@ -700,6 +980,32 @@
         animation: slideUpSheet 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
       }
     }
+
+    /* Минималистичный экран загрузки: только логотип на фоне выбранной темы */
+    #loadingOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--loading-bg, #000000);
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    #loadingOverlay.splash-fade-out {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .prism-splash-logo {
+      width: 96px;
+      height: 96px;
+      animation: prismSplashPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes prismSplashPulse {
+      0%, 100% { transform: scale(1); opacity: 0.94; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
   </style>
 </head>
 
@@ -723,22 +1029,74 @@
     </defs>
   </svg>
 
-  <!-- Экран загрузки -->
-  <div id="loadingOverlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xl">
-    <div class="glass-panel rounded-3xl px-8 py-7 flex flex-col items-center gap-3.5 text-center animate-enter">
-      <div class="w-16 h-16 rounded-2xl glass-subcard p-2.5 flex items-center justify-center">
-        <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" aria-label="Prism">
-          <polygon points="26,12 26,52 44,36 44,36 72,52 57,28" fill="#665bff" />
-          <polygon points="26,52 44,36 44,88 26,88" fill="#1a368a" />
-          <polygon points="57,28 92,48 74,60 64,49" fill="#f43f97" />
-          <polygon points="44,62 64,49 74,60 56,73" fill="#f59e0b" />
-        </svg>
-      </div>
-      <div class="text-2xl font-extrabold tracking-tight">Prism</div>
-      <div class="cf-spinner"></div>
-      <div id="loadingStatusText" class="text-xs font-body opacity-75">Подключение к облаку Prism...</div>
-    </div>
+  <!-- Экран загрузки (только логотип Prism на фоне выбранной темы) -->
+  <div id="loadingOverlay" aria-label="Prism">
+    <svg class="prism-splash-logo" viewBox="0 0 100 100" fill="none" aria-label="Prism">
+      <polygon points="26,12 26,52 44,36 44,36 72,52 57,28" fill="#665bff" />
+      <polygon points="26,52 44,36 44,88 26,88" fill="#1a368a" />
+      <polygon points="57,28 92,48 74,60 64,49" fill="#f43f97" />
+      <polygon points="44,62 64,49 74,60 56,73" fill="#f59e0b" />
+    </svg>
   </div>
+  <script>
+    (function () {
+      try {
+        var basic = {
+          black: ['#000000', '#000000', false],
+          white: ['#f1f5f9', '#ffffff', true],
+          gray: ['#1f232b', '#383e4a', false]
+        };
+        var grad = {
+          dark_prism: ['#050610', '#141b47', false],
+          deep_aurora: ['#030d12', '#0c2e38', false],
+          sunset_liquid: ['#120612', '#34112b', false],
+          cyber_neon: ['#070314', '#1b0b3b', false],
+          emerald_forest: ['#04100b', '#0d3324', false],
+          royal_gold: ['#0c0905', '#2b1e0c', false],
+          ocean_abyss: ['#030a18', '#0c254a', false],
+          midnight_obsidian: ['#06060c', '#1b1a36', false],
+          crimson_ember: ['#120508', '#380e18', false],
+          cosmic_violet: ['#0b0418', '#26104a', false],
+          solar_flare: ['#140804', '#3d190a', false],
+          velvet_rose: ['#140710', '#38122b', false],
+          toxic_lime: ['#040e06', '#102e16', false],
+          crystal_light: ['#e8eef9', '#ffffff', true],
+          sakura_dream: ['#fdf2f8', '#ffffff', true],
+          arctic_ice: ['#ecfeff', '#ffffff', true]
+        };
+        var s = JSON.parse(localStorage.getItem('prism_core_settings') || 'null') || {};
+        var key = basic[s.basicTheme] ? s.basicTheme : 'black';
+        if (basic[s.theme]) {
+          key = s.theme;
+        } else if (grad[s.theme]) {
+          var sess = JSON.parse(localStorage.getItem('prism_core_session') || 'null');
+          var users = JSON.parse(localStorage.getItem('prism_core_users') || '[]');
+          if (sess && Array.isArray(users)) {
+            var me = users.find(function (u) {
+              return u && ((sess.userId && u.id === sess.userId) || (sess.username && String(u.username || '').toLowerCase() === String(sess.username).toLowerCase()));
+            });
+            var verified = me && (me.verified || String(me.username || '').replace(/^@+/, '').toLowerCase() === 'markoblax');
+            if (verified && me.earlyFeatures && me.earlyFeatures.customThemes) {
+              key = s.theme;
+            }
+          }
+        }
+        var pal = basic[key] || grad[key] || basic.black;
+        var bg = key === 'black' ? pal[0] : (key === 'white' ? pal[0] : 'radial-gradient(circle at 50% 45%, ' + pal[1] + ' 0%, ' + pal[0] + ' 80%)');
+        var root = document.documentElement;
+        root.style.setProperty('--loading-bg', bg);
+        root.style.setProperty('--bg-base', key === 'black' ? '#050507' : pal[0]);
+        root.style.backgroundColor = pal[0];
+        var tc = document.getElementById('themeColorMeta');
+        if (tc) tc.setAttribute('content', pal[0]);
+        var ov = document.getElementById('loadingOverlay');
+        if (ov) ov.style.background = bg;
+        if (window.PrismAndroid && typeof window.PrismAndroid.setStatusBar === 'function') {
+          window.PrismAndroid.setStatusBar(pal[0], !!pal[2]);
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <!-- Экран авторизации (Вход / Регистрация) -->
   <div id="authScreen" class="hidden min-h-screen w-full flex items-center justify-center p-4 sm:p-6">
@@ -755,7 +1113,6 @@
         </div>
         <h1 class="text-3xl font-extrabold tracking-tight">Prism</h1>
         <p id="authSubtitle" class="text-xs font-body opacity-75">Войдите в свой аккаунт, чтобы продолжить</p>
-        <div id="authConnectionPill" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-subcard text-[11px] font-body opacity-85"></div>
       </div>
 
       <!-- Переключатель Вход / Регистрация -->
@@ -918,29 +1275,28 @@
       <span id="ptrText">Потяните для обновления</span>
     </div>
 
-    <!-- Мобильная верхняя шапка (Native App Bar) -->
-    <header class="lg:hidden sticky top-0 z-30 px-3 pb-2 mobile-safe-header">
-      <div class="glass-panel rounded-2xl px-3 py-2 flex items-center justify-between gap-2">
-        <button type="button" data-nav="feed" class="flex items-center gap-2 bg-transparent border-0 text-inherit cursor-pointer p-0 shrink-0">
-          <svg class="w-8 h-8 shrink-0" viewBox="0 0 100 100" fill="none" aria-label="Prism">
+    <!-- Мобильная верхняя шапка (бесшовная, без полосы сверху) -->
+    <header class="lg:hidden mobile-app-header">
+      <div class="px-3 py-2 flex items-center justify-between gap-2 max-w-full">
+        <button type="button" data-nav="feed" class="flex items-center gap-1.5 bg-transparent border-0 text-inherit cursor-pointer p-0 shrink-0">
+          <svg class="w-7 h-7 shrink-0" viewBox="0 0 100 100" fill="none" aria-label="Prism">
             <polygon points="26,12 26,52 44,36 44,36 72,52 57,28" fill="#665bff" />
             <polygon points="26,52 44,36 44,88 26,88" fill="#1a368a" />
             <polygon points="57,28 92,48 74,60 64,49" fill="#f43f97" />
             <polygon points="44,62 64,49 74,60 56,73" fill="#f59e0b" />
           </svg>
-          <span class="text-lg font-extrabold tracking-tight">Prism</span>
+          <span class="text-base font-syne font-extrabold tracking-tight">Prism</span>
         </button>
 
-        <div class="flex items-center gap-1.5">
-          <button type="button" id="mobileInstallHeaderBtn" class="hidden liquid-btn liquid-btn-primary px-2.5 py-1.5 text-[11px]" title="Установить приложение">
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0l-4-4m4 4l4-4" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
-            <span>App</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" id="mobileInstallHeaderBtn" class="hidden liquid-btn liquid-btn-primary w-8 h-8 p-0" title="Установить приложение" aria-label="Установить приложение">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0l-4-4m4 4l4-4" /><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
           </button>
-          <button type="button" id="mobileDiscoverBtn" class="liquid-btn p-2" title="Тренды и статистика" aria-label="Тренды и статистика">
+          <button type="button" id="mobileDiscoverBtn" class="liquid-btn w-8 h-8 p-0" title="Тренды и статистика" aria-label="Тренды и статистика">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9" /><line x1="4" y1="15" x2="20" y2="15" /><line x1="10" y1="3" x2="8" y2="21" /><line x1="16" y1="3" x2="14" y2="21" /></svg>
           </button>
-          <button type="button" data-nav="people" id="mobileStatsBadge" class="liquid-btn px-2.5 py-1.5 text-[11px]"></button>
-          <button type="button" data-nav="profile" id="mobileAvatarBtn" class="w-9 h-9 rounded-full overflow-hidden border border-white/35 shrink-0 cursor-pointer p-0"></button>
+          <button type="button" data-nav="people" id="mobileStatsBadge" class="liquid-btn px-2.5 py-1 text-[11px] h-8"></button>
+          <button type="button" data-nav="profile" id="mobileAvatarBtn" class="w-8 h-8 rounded-full overflow-hidden border border-white/35 shrink-0 cursor-pointer p-0"></button>
         </div>
       </div>
     </header>
@@ -970,6 +1326,11 @@
             <button type="button" data-nav="feed" class="nav-item liquid-btn justify-start px-4 py-2.5 text-sm w-full">
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" /></svg>
               <span>Лента</span>
+            </button>
+            <button type="button" data-nav="chats" class="nav-item liquid-btn justify-start px-4 py-2.5 text-sm w-full">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+              <span>Чаты</span>
+              <span id="navChatBadge" class="hidden ml-auto px-2 py-0.5 text-[10px] rounded-full bg-emerald-500 text-white font-bold">0</span>
             </button>
             <button type="button" data-nav="subscriptions" class="nav-item liquid-btn justify-start px-4 py-2.5 text-sm w-full">
               <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
@@ -1004,13 +1365,13 @@
       </aside>
 
       <!-- Центральная колонка -->
-      <main class="lg:col-span-6 flex flex-col gap-4 min-w-0">
+      <main id="mainColumn" class="lg:col-span-6 flex flex-col gap-4 min-w-0">
         <!-- Раздел Ленты -->
-        <section id="feedSection" class="flex flex-col gap-4">
+        <section id="feedSection" class="flex flex-col gap-4 min-w-0 max-w-full">
           <!-- Баннер установки мобильного приложения Prism -->
-          <div id="mobileInstallBanner" class="hidden lg:hidden glass-panel rounded-3xl p-4 flex items-center justify-between gap-3 animate-enter">
-            <div class="flex items-center gap-3 min-w-0 flex-1">
-              <div class="w-10 h-10 rounded-2xl glass-subcard p-1.5 shrink-0 flex items-center justify-center">
+          <div id="mobileInstallBanner" class="hidden lg:hidden glass-panel rounded-3xl p-3.5 flex flex-wrap items-center justify-between gap-2.5 animate-enter">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+              <div class="w-9 h-9 rounded-2xl glass-subcard p-1.5 shrink-0 flex items-center justify-center">
                 <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" aria-hidden="true">
                   <polygon points="26,12 26,52 44,36 44,36 72,52 57,28" fill="#665bff" />
                   <polygon points="26,52 44,36 44,88 26,88" fill="#1a368a" />
@@ -1020,12 +1381,12 @@
               </div>
               <div class="min-w-0 flex-1">
                 <div class="text-sm font-extrabold truncate">Приложение Prism</div>
-                <div class="text-[11px] font-body opacity-75">Установите на экран телефона для полного экрана</div>
+                <div class="text-[11px] font-body opacity-75 safe-text">Установите на рабочий стол телефона</div>
               </div>
             </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button type="button" id="mobileInstallBannerBtn" class="liquid-btn liquid-btn-primary px-3.5 py-2 text-xs">Установить</button>
-              <button type="button" id="mobileInstallDismissBtn" class="liquid-btn px-2.5 py-2 text-xs" aria-label="Скрыть">×</button>
+            <div class="flex items-center gap-1.5 shrink-0 ml-auto">
+              <button type="button" id="mobileInstallBannerBtn" class="liquid-btn liquid-btn-primary px-3 py-1.5 text-xs">Установить</button>
+              <button type="button" id="mobileInstallDismissBtn" class="liquid-btn w-8 h-8 p-0 text-xs" aria-label="Скрыть">×</button>
             </div>
           </div>
 
@@ -1041,7 +1402,7 @@
           <!-- Панель поиска и фильтров ленты -->
           <div class="glass-panel rounded-3xl p-4 flex flex-col gap-3">
             <div class="flex flex-wrap items-center gap-2">
-              <div class="relative flex-1 min-w-[180px]">
+              <div class="relative flex-1 min-w-0 w-full">
                 <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
                 <input id="feedSearchInput" type="search" placeholder="Поиск постов, @ников и #тегов..." class="glass-input w-full rounded-full pl-10 pr-4 py-2 text-xs" />
               </div>
@@ -1070,7 +1431,7 @@
           <!-- Компактная строка создания поста (только мобильное приложение) -->
           <div id="mobileComposerTrigger" class="lg:hidden glass-panel rounded-3xl p-3 flex items-center gap-2.5">
             <div id="mobileTriggerAvatar" class="w-10 h-10 rounded-full shrink-0 overflow-hidden"></div>
-            <button type="button" id="openMobileComposeTextBtn" class="glass-input flex-1 text-left rounded-full px-4 py-2.5 text-sm opacity-75 cursor-pointer">
+            <button type="button" id="openMobileComposeTextBtn" class="glass-input flex-1 min-w-0 truncate text-left rounded-full px-3.5 py-2 text-sm opacity-75 cursor-pointer">
               Поделитесь мыслями...
             </button>
             <button type="button" id="openMobileComposePhotoBtn" class="liquid-btn p-2.5" aria-label="Прикрепить фото">
@@ -1127,18 +1488,21 @@
           <div id="postsContainer" class="flex flex-col gap-4"></div>
         </section>
 
+        <!-- Раздел Чаты и переписки -->
+        <section id="chatsSection" class="hidden flex-col gap-3 min-w-0 max-w-full"></section>
+
         <!-- Раздел Люди / Друзья -->
-        <section id="peopleSection" class="hidden flex-col gap-4"></section>
+        <section id="peopleSection" class="hidden flex-col gap-4 min-w-0 max-w-full"></section>
 
         <!-- Раздел Профиль -->
-        <section id="profileSection" class="hidden flex-col gap-4"></section>
+        <section id="profileSection" class="hidden flex-col gap-4 min-w-0 max-w-full"></section>
 
         <!-- Раздел Настройки -->
-        <section id="settingsSection" class="hidden flex-col gap-4"></section>
+        <section id="settingsSection" class="hidden flex-col gap-4 min-w-0 max-w-full"></section>
       </main>
 
       <!-- Правая колонка (Desktop) -->
-      <aside class="hidden lg:flex lg:col-span-3 flex-col gap-4 sticky top-6">
+      <aside id="rightSidebar" class="hidden lg:flex lg:col-span-3 flex-col gap-4 sticky top-6">
         <div id="rightTrendsCard" class="glass-panel rounded-3xl p-5 flex flex-col gap-3"></div>
         <div id="rightPeopleCard" class="glass-panel rounded-3xl p-5 flex flex-col gap-3"></div>
       </aside>
@@ -1151,15 +1515,15 @@
 
     <!-- Мобильная нижняя навигация (Native App Tab Bar) -->
     <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 px-2.5 pt-1 pointer-events-none mobile-safe-nav">
-      <div class="glass-panel rounded-3xl p-1.5 flex items-center justify-around gap-1 pointer-events-auto max-w-md mx-auto">
+      <div class="glass-panel rounded-3xl p-1 flex items-center justify-between gap-1 pointer-events-auto w-full max-w-md mx-auto">
         <button type="button" data-nav="feed" class="mobile-nav-item mobile-tab-btn liquid-btn" title="Лента">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" /></svg>
           <span>Лента</span>
         </button>
-        <button type="button" data-nav="subscriptions" class="mobile-nav-item mobile-tab-btn liquid-btn relative" title="Подписки">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
-          <span>Подписки</span>
-          <span id="mobileSubsDot" class="hidden absolute top-1 right-2.5 px-1.5 py-0.2 rounded-full bg-cyan-500 text-white text-[9px] font-bold">0</span>
+        <button type="button" data-nav="chats" class="mobile-nav-item mobile-tab-btn liquid-btn relative" title="Чаты">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+          <span>Чаты</span>
+          <span id="mobileChatDot" class="hidden absolute top-1 right-2 px-1.5 py-0.2 rounded-full bg-emerald-500 text-white text-[9px] font-bold">0</span>
         </button>
         <button type="button" data-nav="people" class="mobile-nav-item mobile-tab-btn liquid-btn relative" title="Люди">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
@@ -1301,6 +1665,19 @@
     </div>
   </div>
 
+  <!-- Модальное окно создания нового чата -->
+  <div id="newChatModal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-4 bg-black/65 backdrop-blur-sm">
+    <div class="glass-panel bottom-sheet-panel rounded-t-3xl sm:rounded-3xl rounded-b-none sm:rounded-b-3xl w-full max-w-md p-5 flex flex-col gap-3.5 max-h-[82dvh]">
+      <div class="sheet-handle sm:hidden"></div>
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="text-lg font-extrabold">Новый чат</h3>
+        <button type="button" id="newChatCloseBtn" class="liquid-btn px-3 py-1 text-xs">×</button>
+      </div>
+      <input id="newChatSearchInput" type="search" placeholder="Найти участника по имени или @нику..." class="glass-input w-full rounded-full px-4 py-2 text-xs" />
+      <div id="newChatUsersList" class="flex flex-col gap-2 overflow-y-auto pr-0.5 max-h-[52dvh]"></div>
+    </div>
+  </div>
+
   <!-- Полноэкранный просмотрщик фото (Lightbox) -->
   <div id="mediaLightbox" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
     <button id="lightboxCloseBtn" type="button" class="liquid-btn absolute top-4 right-4 px-3.5 py-2 text-xs z-10">Закрыть ×</button>
@@ -1344,6 +1721,7 @@
       users: 'prism_core_users',
       posts: 'prism_core_posts',
       friendships: 'prism_core_friendships',
+      messages: 'prism_core_messages',
       vault: 'prism_core_vault',
       session: 'prism_core_session',
       settings: 'prism_core_settings',
@@ -1366,7 +1744,15 @@
       'linear-gradient(135deg, #1d4ed8, #7c3aed)'
     ];
 
-    const REACTION_EMOJIS = ['❤️', '🔥', '😂', '😮', '😢', '👏', '✨'];
+    const REACTION_CATEGORIES = [
+      { name: 'Популярные', emojis: ['❤️', '🔥', '👍', '👎', '😂', '🤣', '🥹', '😍', '🥰', '😘', '😎', '🤩'] },
+      { name: 'Эмоции', emojis: ['😮', '😱', '🤯', '🤔', '🤨', '😏', '🙄', '😴', '😢', '😭', '😡', '🤬'] },
+      { name: 'Жесты', emojis: ['👏', '🙌', '🙏', '🤝', '✌️', '👌', '🫡', '🫶', '💪', '👀', '💀', '🤡'] },
+      { name: 'Вайб', emojis: ['✨', '💯', '⭐', '💎', '🎉', '🚀', '⚡', '🌈', '🎵', '💔', '👑', '🍿'] }
+    ];
+    const REACTION_EMOJIS = REACTION_CATEGORIES.flatMap(c => c.emojis);
+    const CHAT_REACTION_EMOJIS = ['❤️', '🔥', '👍', '👎', '😂', '🤣', '😍', '😮', '😢', '😭', '😡', '👏', '🙏', '🤝', '💀', '✨', '💯', '🎉'];
+    const GLOBAL_CHAT_ID = 'global';
 
     const POST_LANGUAGES = [
       { code: 'ru', name: 'Русский' },
@@ -1545,6 +1931,15 @@
     let usersList = [];
     let postsList = [];
     let friendshipsList = [];
+    let messagesList = [];
+    let activeChatId = null;
+    let chatSearchQuery = '';
+    let newChatSearchQuery = '';
+    let chatReplyTarget = null;
+    let chatPendingImage = null;
+    let openChatReactMsgId = null;
+    let chatCloudPermError = false;
+    let chatShouldScrollBottom = true;
 
     let currentAccountId = null;
     let sessionStartedAt = Date.now();
@@ -1591,6 +1986,147 @@
     const inFlightActions = new Set();
     let lastUsersStructuralSig = '';
     let deferredFeedRefresh = false;
+
+    function getDmChatId(uidA, uidB) {
+      return 'dm_' + [String(uidA || ''), String(uidB || '')].sort().join('__');
+    }
+
+    function getChatPartnerId(chatId, meId) {
+      if (!chatId || chatId === GLOBAL_CHAT_ID) return null;
+      const body = String(chatId).replace(/^dm_/, '');
+      const parts = body.split('__');
+      if (parts.length !== 2) return null;
+      return parts[0] === meId ? parts[1] : parts[0];
+    }
+
+    function isMessageForMe(msg, meId) {
+      if (!msg || !meId) return false;
+      if (msg.chatId === GLOBAL_CHAT_ID || msg.chatType === 'global') return true;
+      if (msg.fromId === meId || msg.toId === meId) return true;
+      return Array.isArray(msg.participants) && msg.participants.includes(meId);
+    }
+
+    function getChatReadStorageKey(meId) {
+      return `prism_chat_read_${meId}`;
+    }
+
+    function getChatReadMap(meId) {
+      if (!meId) return {};
+      const m = readJsonLS(getChatReadStorageKey(meId), {});
+      return (m && typeof m === 'object') ? m : {};
+    }
+
+    function markChatRead(chatId, tsMs = Date.now()) {
+      const me = getCurrentUser();
+      if (!me || !chatId) return;
+      const map = getChatReadMap(me.id);
+      if ((Number(map[chatId]) || 0) < tsMs) {
+        map[chatId] = tsMs;
+        writeJsonLS(getChatReadStorageKey(me.id), map);
+      }
+    }
+
+    function getUnreadCountForChat(chatId, meId) {
+      if (!chatId || !meId) return 0;
+      const readAt = Number(getChatReadMap(meId)[chatId]) || 0;
+      return messagesList.filter(m =>
+        m && !m.deleted && m.chatId === chatId && m.fromId !== meId && parseTimestampMs(m.createdAt) > readAt
+      ).length;
+    }
+
+    function getTotalDmUnread(meId) {
+      if (!meId) return { dm: 0, global: 0 };
+      const readMap = getChatReadMap(meId);
+      let dm = 0;
+      let globalCnt = 0;
+      messagesList.forEach(m => {
+        if (!m || m.deleted || m.fromId === meId || !isMessageForMe(m, meId)) return;
+        const readAt = Number(readMap[m.chatId]) || 0;
+        if (parseTimestampMs(m.createdAt) > readAt) {
+          if (m.chatId === GLOBAL_CHAT_ID) globalCnt++;
+          else dm++;
+        }
+      });
+      return { dm, global: globalCnt };
+    }
+
+    function formatChatTime(iso) {
+      const ts = parseTimestampMs(iso);
+      if (!ts) return '';
+      return new Date(ts).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function formatChatDateLabel(iso) {
+      const ts = parseTimestampMs(iso);
+      if (!ts) return '';
+      const d = new Date(ts);
+      const today = new Date();
+      const yest = new Date();
+      yest.setDate(today.getDate() - 1);
+      if (d.toDateString() === today.toDateString()) return 'Сегодня';
+      if (d.toDateString() === yest.toDateString()) return 'Вчера';
+      return d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' });
+    }
+
+    function openChatWithUser(targetUserId) {
+      const me = getCurrentUser();
+      const target = getUserById(targetUserId);
+      if (!me || !target || target.id === me.id) return;
+      activeChatId = getDmChatId(me.id, target.id);
+      chatReplyTarget = null;
+      chatPendingImage = null;
+      openChatReactMsgId = null;
+      chatShouldScrollBottom = true;
+      markChatRead(activeChatId, Date.now());
+      document.getElementById('newChatModal')?.classList.add('hidden');
+      switchTab('chats');
+    }
+
+    function openNewChatModal() {
+      newChatSearchQuery = '';
+      const inp = document.getElementById('newChatSearchInput');
+      if (inp) inp.value = '';
+      renderNewChatModalList();
+      document.getElementById('newChatModal')?.classList.remove('hidden');
+      setTimeout(() => inp?.focus(), 100);
+    }
+
+    function renderNewChatModalList() {
+      const me = getCurrentUser();
+      const box = document.getElementById('newChatUsersList');
+      if (!me || !box) return;
+      const q = newChatSearchQuery.trim().toLowerCase();
+      const list = usersList
+        .filter(u => u.id !== me.id && (!q || `${u.name} @${getUserHandle(u)}`.toLowerCase().includes(q)))
+        .sort((a, b) => (isUserOnline(b) ? 1 : 0) - (isUserOnline(a) ? 1 : 0) || parseTimestampMs(b.lastSeen) - parseTimestampMs(a.lastSeen));
+
+      box.innerHTML = `
+        <button type="button" data-select-chat="${GLOBAL_CHAT_ID}" class="glass-subcard rounded-2xl p-3 flex items-center gap-3 text-left w-full border-0 text-inherit cursor-pointer hover:bg-white/15">
+          <div class="w-10 h-10 rounded-full shrink-0 flex items-center justify-center font-extrabold text-white" style="background:linear-gradient(135deg,#635bff,#06b6d4,#f43f97)">#</div>
+          <div class="min-w-0 flex-1">
+            <div class="text-sm font-extrabold truncate">Общий чат Prism</div>
+            <div class="text-[11px] font-body opacity-70 truncate">Переписка со всеми участниками (${usersList.length})</div>
+          </div>
+        </button>
+        ${list.length ? list.map(u => {
+          const online = isUserOnline(u);
+          return `
+            <button type="button" data-open-dm="${escapeHtml(u.id)}" class="glass-subcard rounded-2xl p-3 flex items-center gap-3 text-left w-full border-0 text-inherit cursor-pointer hover:bg-white/15">
+              <div class="relative shrink-0">
+                ${renderAvatarMarkup(u, 'w-10 h-10 text-xs')}
+                ${online ? '<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
+              </div>
+              <div class="min-w-0 flex-1 overflow-hidden">
+                <div class="text-sm font-bold flex items-center gap-1 min-w-0">
+                  ${renderDisplayNameHtml(u)}
+                  ${renderVerifiedBadge(u, 'w-3.5 h-3.5')}
+                </div>
+                <div class="text-[11px] font-body opacity-70 truncate">@${escapeHtml(getUserHandle(u))} · ${online ? 'онлайн' : formatRelativeTime(u.lastSeen)}</div>
+              </div>
+            </button>`;
+        }).join('') : `<p class="text-xs font-body opacity-70 text-center py-4">Участники не найдены</p>`}
+      `;
+    }
     let deferredInstallPrompt = null;
     let isStandaloneApp = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
     let mobileInstallDismissed = false;
@@ -1699,7 +2235,6 @@
       if (!me || !box) return;
       appHaptic(8);
       const onlineCount = usersList.filter(isUserOnline).length;
-      const isCloud = storageMode === 'firebase';
       const tagMap = new Map();
       postsList.forEach(p => {
         const matches = String(p.text || '').match(/#[a-zA-Zа-яА-ЯёЁ0-9_]{2,32}/g) || [];
@@ -1714,10 +2249,6 @@
         <div class="glass-subcard rounded-2xl p-4 flex flex-col gap-3">
           <div class="flex items-center justify-between text-xs">
             <span class="font-bold uppercase tracking-wider opacity-75">Сообщество</span>
-            <span class="inline-flex items-center gap-1.5 font-body font-semibold">
-              <span class="w-2 h-2 rounded-full ${isCloud ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
-              <span>${isCloud ? 'Облако' : 'Локально'}</span>
-            </span>
           </div>
           <div class="grid grid-cols-3 gap-2 text-center">
             <div class="rounded-xl bg-white/5 p-2.5">
@@ -1750,6 +2281,8 @@
         </div>
 
         <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" id="mobileDiscoverChatsBtn" class="liquid-btn py-2.5 text-xs">Чаты</button>
+          <button type="button" id="mobileDiscoverSubsBtn" class="liquid-btn py-2.5 text-xs">Подписки</button>
           <button type="button" id="mobileDiscoverSavedBtn" class="liquid-btn py-2.5 text-xs">Сохранённое</button>
           <button type="button" id="mobileDiscoverInstallBtn" class="liquid-btn ${isStandaloneApp ? '' : 'liquid-btn-primary'} py-2.5 text-xs">${isStandaloneApp ? 'Приложение активно' : 'Установить App'}</button>
         </div>
@@ -1763,6 +2296,17 @@
           document.getElementById('mobileDiscoverSheet').classList.add('hidden');
           renderAll();
         });
+      });
+
+      document.getElementById('mobileDiscoverChatsBtn')?.addEventListener('click', () => {
+        document.getElementById('mobileDiscoverSheet').classList.add('hidden');
+        switchTab('chats');
+      });
+
+      document.getElementById('mobileDiscoverSubsBtn')?.addEventListener('click', () => {
+        document.getElementById('mobileDiscoverSheet').classList.add('hidden');
+        feedFilter = 'subscriptions';
+        switchTab('subscriptions');
       });
 
       document.getElementById('mobileDiscoverSavedBtn')?.addEventListener('click', () => {
@@ -1850,7 +2394,7 @@
 
     function renderDisplayNameHtml(user) {
       const cls = hasEarlyFeature(user, 'gradientName') ? 'verified-gradient-name' : '';
-      return `<span class="truncate ${cls}">${escapeHtml(user?.name || 'Участник')}</span>`;
+      return `<span class="truncate min-w-0 ${cls}">${escapeHtml(user?.name || 'Участник')}</span>`;
     }
 
     function renderVerifiedBadge(user, sizeClass = 'w-4 h-4') {
@@ -2027,7 +2571,8 @@
       google:   { max: 5,  windowMs: 120000, minGapMs: 1500, label: 'попыток входа через Google' },
       post:     { max: 3,  windowMs: 60000,  minGapMs: 8000, label: 'публикаций' },
       comment:  { max: 5,  windowMs: 60000,  minGapMs: 3500, label: 'комментариев' },
-      engage:   { max: 25, windowMs: 30000,  minGapMs: 250,  label: 'действий' },
+      engage:   { max: 40, windowMs: 30000,  minGapMs: 200,  label: 'действий' },
+      message:  { max: 25, windowMs: 60000,  minGapMs: 350,  label: 'сообщений' },
       friend:   { max: 6,  windowMs: 60000,  minGapMs: 1200, label: 'заявок' },
       profile:  { max: 6,  windowMs: 60000,  minGapMs: 1500, label: 'изменений профиля' }
     };
@@ -2443,11 +2988,7 @@
     }
 
     function updateAuthConnectionPill() {
-      const pill = document.getElementById('authConnectionPill');
-      if (!pill) return;
-      const isCloud = storageMode === 'firebase';
-      pill.innerHTML = `<span class="w-2 h-2 rounded-full ${isCloud ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
-        <span>${isCloud ? 'Облако Prism подключено' : 'Локальный режим'}</span>`;
+      // Статус подключения отображается только в разделе «Настройки»
     }
 
     /* =========================================================
@@ -2513,6 +3054,7 @@
       if (colName === 'prism_users') return CORE_KEYS.users;
       if (colName === 'prism_posts') return CORE_KEYS.posts;
       if (colName === 'prism_friendships') return CORE_KEYS.friendships;
+      if (colName === 'prism_messages') return CORE_KEYS.messages;
       return CORE_KEYS.users;
     }
 
@@ -2551,8 +3093,10 @@
       root.style.setProperty('--radius-card', radiusMap[appearance.cardRadius] || '1.5rem');
       root.style.setProperty('--font-scale', String(scaleMap[appearance.fontSize] || 1));
       root.style.setProperty('--bg-base', th.base);
+      document.documentElement.style.backgroundColor = th.base;
+      root.style.setProperty('--loading-bg', effectiveThemeKey === 'black' ? '#000000' : (effectiveThemeKey === 'white' ? th.base : 'radial-gradient(circle at 50% 45%, ' + th.radial + ' 0%, ' + th.base + ' 80%)'));
       const tcMeta = document.getElementById('themeColorMeta');
-      if (tcMeta) tcMeta.setAttribute('content', th.base);
+      if (tcMeta) tcMeta.setAttribute('content', th.radial || th.base);
       root.style.setProperty('--bg-radial', th.radial);
       root.style.setProperty('--orb-1', th.o1);
       root.style.setProperty('--orb-2', th.o2);
@@ -2785,6 +3329,11 @@
       const idbUsers = (await idbGet(CORE_KEYS.users) || []).map(normalizeUser).filter(Boolean);
       const idbPosts = (await idbGet(CORE_KEYS.posts) || []).map(normalizePost).filter(Boolean);
       const idbFriends = (await idbGet(CORE_KEYS.friendships) || []).map(normalizeFriendship).filter(Boolean);
+      const coreMsgs = (readJsonLS(CORE_KEYS.messages, []) || []).filter(m => m && !m.deleted);
+      const idbMsgs = (await idbGet(CORE_KEYS.messages) || []).filter(m => m && !m.deleted);
+      const msgMap = new Map();
+      [...idbMsgs, ...coreMsgs].forEach(m => { if (m && m.id) msgMap.set(m.id, m); });
+      messagesList = Array.from(msgMap.values());
       const idbSession = await idbGet(CORE_KEYS.session);
       const idbSettings = await idbGet(CORE_KEYS.settings);
 
@@ -2951,6 +3500,7 @@
       usersList = (readJsonLS(CORE_KEYS.users, []) || []).filter(u => u && !u.deleted);
       postsList = (readJsonLS(CORE_KEYS.posts, []) || []).filter(p => p && !p.deleted);
       friendshipsList = (readJsonLS(CORE_KEYS.friendships, []) || []).filter(f => f && !f.deleted);
+      messagesList = (readJsonLS(CORE_KEYS.messages, []) || []).filter(m => m && !m.deleted);
     }
 
     function assertSafePayloadSize(obj) {
@@ -2964,6 +3514,7 @@
       if (colName === 'prism_users') return usersList;
       if (colName === 'prism_posts') return postsList;
       if (colName === 'prism_friendships') return friendshipsList;
+      if (colName === 'prism_messages') return messagesList;
       return usersList;
     }
 
@@ -3075,6 +3626,8 @@
         postsList = postsList.filter(x => x.id !== id && !targetDocIds.includes(x._docId));
       } else if (colName === 'prism_friendships') {
         friendshipsList = friendshipsList.filter(x => x.id !== id && !targetDocIds.includes(x._docId));
+      } else if (colName === 'prism_messages') {
+        messagesList = messagesList.filter(x => x.id !== id && !targetDocIds.includes(x._docId));
       }
       if (getCurrentUser()) {
         renderAll();
@@ -3456,7 +4009,11 @@
     }
 
     function finishInitialLoad() {
-      document.getElementById('loadingOverlay')?.classList.add('hidden');
+      const lo = document.getElementById('loadingOverlay');
+      if (lo && !lo.classList.contains('hidden')) {
+        lo.classList.add('splash-fade-out');
+        setTimeout(() => lo.classList.add('hidden'), 320);
+      }
       updateAuthConnectionPill();
       if (!initialDataLoaded) {
         initialDataLoaded = true;
@@ -3561,7 +4118,19 @@
       updateNavStates();
 
       const isFeedLike = activeTab === 'feed' || activeTab === 'saved' || activeTab === 'subscriptions';
+      const isChats = activeTab === 'chats';
+      const mainCol = document.getElementById('mainColumn');
+      const rightSide = document.getElementById('rightSidebar');
+      if (mainCol) {
+        mainCol.classList.toggle('lg:col-span-6', !isChats);
+        mainCol.classList.toggle('lg:col-span-9', isChats);
+      }
+      if (rightSide) {
+        rightSide.classList.toggle('lg:flex', !isChats);
+      }
+
       document.getElementById('feedSection').classList.toggle('hidden', !isFeedLike);
+      document.getElementById('chatsSection').classList.toggle('hidden', !isChats);
       document.getElementById('peopleSection').classList.toggle('hidden', activeTab !== 'people');
       document.getElementById('profileSection').classList.toggle('hidden', activeTab !== 'profile');
       document.getElementById('settingsSection').classList.toggle('hidden', activeTab !== 'settings');
@@ -3575,6 +4144,8 @@
           deferredFeedRefresh = false;
           renderFeedSection(me);
         }
+      } else if (isChats) {
+        renderChatsSection(me, { preserveInput: fromSnapshot });
       } else if (activeTab === 'people') {
         if (!(fromSnapshot && isUserEditingFieldInside('peopleSection'))) {
           renderPeopleSection(me);
@@ -3626,17 +4197,37 @@
       }
 
       const onlineCount = usersList.filter(isUserOnline).length;
-      const isCloud = storageMode === 'firebase';
 
-      const mobSubsDot = document.getElementById('mobileSubsDot');
-      if (mobSubsDot) {
-        mobSubsDot.textContent = String(subsCount);
-        mobSubsDot.classList.toggle('hidden', subsCount === 0);
+      const unreadInfo = getTotalDmUnread(me.id);
+      const totalUnreadShow = unreadInfo.dm;
+      const navChatBadge = document.getElementById('navChatBadge');
+      if (navChatBadge) {
+        if (totalUnreadShow > 0) {
+          navChatBadge.textContent = totalUnreadShow > 99 ? '99+' : String(totalUnreadShow);
+          navChatBadge.classList.remove('hidden');
+        } else if (unreadInfo.global > 0) {
+          navChatBadge.textContent = '•';
+          navChatBadge.classList.remove('hidden');
+        } else {
+          navChatBadge.classList.add('hidden');
+        }
+      }
+      const mobChatDot = document.getElementById('mobileChatDot');
+      if (mobChatDot) {
+        if (totalUnreadShow > 0) {
+          mobChatDot.textContent = totalUnreadShow > 99 ? '99+' : String(totalUnreadShow);
+          mobChatDot.classList.remove('hidden');
+        } else if (unreadInfo.global > 0) {
+          mobChatDot.textContent = '•';
+          mobChatDot.classList.remove('hidden');
+        } else {
+          mobChatDot.classList.add('hidden');
+        }
       }
 
       const mobBadge = document.getElementById('mobileStatsBadge');
-      mobBadge.innerHTML = `<span class="w-2 h-2 rounded-full ${isCloud ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
-        <span>${onlineCount} онлайн</span>`;
+      mobBadge.innerHTML = `<span class="w-2 h-2 rounded-full shrink-0 bg-emerald-400"></span>
+        <span>${onlineCount}</span>`;
       updateInstallUiVisibility();
 
       const mobAvatar = document.getElementById('mobileAvatarBtn');
@@ -3673,10 +4264,6 @@
       statsCard.innerHTML = `
         <div class="flex items-center justify-between gap-2">
           <span class="text-xs font-bold uppercase tracking-wider opacity-75">Сообщество</span>
-          <span class="inline-flex items-center gap-1.5 text-[11px] font-body font-semibold">
-            <span class="w-2 h-2 rounded-full ${isCloud ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
-            <span>${isCloud ? 'Облако' : 'Локально'}</span>
-          </span>
         </div>
 
         <div class="grid grid-cols-3 gap-2 text-center">
@@ -3756,7 +4343,7 @@
               const following = isFollowingUser(me.id, u.id);
               return `
                 <div class="glass-subcard rounded-2xl p-2.5 flex items-center justify-between gap-2">
-                  <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-center gap-2.5 min-w-0 flex-1 text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
+                  <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-center gap-2.5 min-w-0 flex-1 overflow-hidden text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
                     <div class="relative shrink-0">
                       ${renderAvatarMarkup(u, 'w-9 h-9 text-xs')}
                       ${online ? '<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
@@ -4025,32 +4612,33 @@
       return `
         <article class="post-card glass-panel rounded-3xl p-4 sm:p-5 flex flex-col gap-3.5 animate-enter" data-post-id="${escapeHtml(post.id)}">
           ${isPinned ? `<div class="text-[11px] font-body font-bold text-cyan-300 flex items-center gap-1.5"><span>📌 Закреплённый пост</span></div>` : ''}
-          <div class="flex flex-wrap items-start justify-between gap-2.5">
-            <button type="button" data-view-profile="${escapeHtml(author.id)}" class="flex items-center gap-3 min-w-0 flex-1 text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
+          <div class="post-card-header ${canManagePost ? 'has-manage-actions' : ''}">
+            <button type="button" data-view-profile="${escapeHtml(author.id)}" class="post-card-author-btn">
               <div class="relative shrink-0">
-                ${renderAvatarMarkup(author, 'w-11 h-11 text-xs')}
-                ${online ? '<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
+                ${renderAvatarMarkup(author, 'w-10 h-10 sm:w-11 sm:h-11 text-xs')}
+                ${online ? '<span class="absolute bottom-0 right-0 w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
               </div>
-              <div class="min-w-0 flex-1">
-                <div class="text-sm font-extrabold flex items-center gap-1 min-w-0">
+              <div class="post-card-author-meta">
+                <div class="post-card-name-row text-sm font-extrabold">
                   ${renderDisplayNameHtml(author)}
                   ${renderVerifiedBadge(author, 'w-4 h-4')}
                 </div>
-                <div class="text-xs font-body opacity-70 truncate">
-                  @${escapeHtml(getUserHandle(author))} · ${escapeHtml(formatRelativeTime(post.createdAt))}
-                  ${post.editedAt ? ` · <span class="italic">${post.editedByAdmin ? 'изменено админом' : 'изменено'}</span>` : ''}
+                <div class="post-card-handle-row text-[11px] sm:text-xs font-body opacity-70">
+                  @${escapeHtml(getUserHandle(author))} · ${escapeHtml(formatRelativeTime(post.createdAt))}${post.editedAt ? ` · <span class="italic">${post.editedByAdmin ? 'ред. админ' : 'ред.'}</span>` : ''}
                 </div>
               </div>
             </button>
 
             ${!isMine && !canManagePost ? `
-              <button type="button" data-toggle-follow="${escapeHtml(author.id)}" class="liquid-btn ${isFollowingUser(me.id, author.id) ? 'liquid-btn-active' : ''} px-3 py-1.5 text-[11px] shrink-0">
-                ${isFollowingUser(me.id, author.id) ? 'Вы подписаны' : '+ Подписаться'}
-              </button>
+              <div class="post-card-actions shrink-0">
+                <button type="button" data-toggle-follow="${escapeHtml(author.id)}" class="liquid-btn ${isFollowingUser(me.id, author.id) ? 'liquid-btn-active' : ''} px-3 py-1.5 text-[11px]">
+                  ${isFollowingUser(me.id, author.id) ? 'Подписаны' : '+ Подписка'}
+                </button>
+              </div>
             ` : ''}
 
             ${canManagePost ? `
-              <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+              <div class="post-card-actions">
                 ${isMine && hasEarlyFeature(me, 'pinPost') ? `
                   <button type="button" data-pin-post="${escapeHtml(post.id)}" class="liquid-btn ${isPinned ? 'liquid-btn-active' : ''} px-2.5 py-1.5 text-[11px]" title="${isPinned ? 'Открепить пост' : 'Закрепить в профиле'}">
                     📌
@@ -4089,14 +4677,24 @@
           ` : ''}
 
           ${pickerOpen ? `
-            <div class="glass-subcard rounded-2xl p-2 flex flex-wrap items-center gap-1.5 animate-enter">
-              ${REACTION_EMOJIS.map(emoji => {
-                const reacted = Array.isArray(reactions[emoji]) && reactions[emoji].includes(me.id);
-                return `
-                  <button type="button" data-react-post="${escapeHtml(post.id)}" data-emoji="${escapeHtml(emoji)}" class="liquid-btn ${reacted ? 'liquid-btn-primary' : ''} px-2.5 py-1.5 text-sm">
-                    ${emoji}
-                  </button>`;
-              }).join('')}
+            <div class="glass-subcard rounded-2xl p-3 flex flex-col gap-2.5 animate-enter">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-body font-bold opacity-80">Выберите реакцию (${REACTION_EMOJIS.length})</span>
+                <button type="button" data-open-reactions="${escapeHtml(post.id)}" class="liquid-btn px-2 py-0.5 text-[11px]" aria-label="Закрыть">×</button>
+              </div>
+              <div class="flex flex-col gap-2.5 max-h-56 overflow-y-auto pr-0.5">
+                ${REACTION_CATEGORIES.map(cat => `
+                  <div class="flex flex-col gap-1">
+                    <span class="text-[10px] font-body uppercase tracking-wider opacity-55">${escapeHtml(cat.name)}</span>
+                    <div class="reaction-picker-grid">
+                      ${cat.emojis.map(emoji => {
+                        const reacted = Array.isArray(reactions[emoji]) && reactions[emoji].includes(me.id);
+                        return `<button type="button" data-react-post="${escapeHtml(post.id)}" data-emoji="${escapeHtml(emoji)}" class="reaction-emoji-btn ${reacted ? 'active' : ''}" aria-label="${escapeHtml(emoji)}">${emoji}</button>`;
+                      }).join('')}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
             </div>
           ` : ''}
 
@@ -4135,13 +4733,13 @@
                     ${renderAvatarMarkup(cAuthor, 'w-7 h-7 text-[10px]')}
                   </button>
                   <div class="min-w-0 flex-1 flex flex-col gap-1">
-                    <div class="flex flex-wrap items-center justify-between gap-1">
-                      <span class="text-xs font-bold inline-flex items-center gap-1">
-                        <span>${escapeHtml(cAuthor.name)}</span>
+                    <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 min-w-0">
+                      <span class="text-xs font-bold inline-flex items-center gap-1 min-w-0 max-w-full overflow-hidden">
+                        <span class="truncate min-w-0">${escapeHtml(cAuthor.name)}</span>
                         ${renderVerifiedBadge(cAuthor, 'w-3.5 h-3.5')}
-                        ${c.authorId === post.authorId ? '<span class="px-1.5 py-0.5 rounded-full bg-indigo-500/25 border border-indigo-300/30 text-[9px] font-semibold">Автор</span>' : ''}
+                        ${c.authorId === post.authorId ? '<span class="shrink-0 px-1.5 py-0.5 rounded-full bg-indigo-500/25 border border-indigo-300/30 text-[9px] font-semibold">Автор</span>' : ''}
                       </span>
-                      <span class="text-[10px] font-body opacity-65">${escapeHtml(formatRelativeTime(c.createdAt))}</span>
+                      <span class="text-[10px] font-body opacity-65 shrink-0">${escapeHtml(formatRelativeTime(c.createdAt))}</span>
                     </div>
 
                     ${c.replyTo && c.replyTo.authorName ? `
@@ -4176,7 +4774,7 @@
                     </div>
                   </div>
                   ${(c.authorId === me.id || canManagePost) ? `
-                    <button type="button" data-del-comment="${escapeHtml(post.id)}::${escapeHtml(c.id)}" class="text-xs opacity-60 hover:opacity-100 bg-transparent border-0 text-inherit cursor-pointer px-1" title="Удалить">×</button>
+                    <button type="button" data-del-comment="${escapeHtml(post.id)}::${escapeHtml(c.id)}" class="shrink-0 self-start text-sm leading-none opacity-65 hover:opacity-100 bg-transparent border-0 text-inherit cursor-pointer px-1.5 py-0.5" title="Удалить">×</button>
                   ` : ''}
                 </div>
               `;
@@ -4203,6 +4801,465 @@
           </div>
         </article>
       `;
+    }
+
+    function renderChatsSection(me, opts = {}) {
+      const section = document.getElementById('chatsSection');
+      if (!section) return;
+
+      // Save current draft text & scroll state before repaint
+      const prevInput = document.getElementById('chatMessageInput');
+      const prevDraft = prevInput ? prevInput.value : '';
+      const prevHadFocus = document.activeElement === prevInput;
+      const prevScrollEl = document.getElementById('chatMessagesScroll');
+      const wasNearBottom = !prevScrollEl || (prevScrollEl.scrollHeight - prevScrollEl.scrollTop - prevScrollEl.clientHeight < 90);
+      const prevScrollTop = prevScrollEl ? prevScrollEl.scrollTop : 0;
+
+      // Build conversation list (Global + all DMs)
+      const q = chatSearchQuery.trim().toLowerCase();
+      const convMap = new Map();
+
+      messagesList.forEach(m => {
+        if (!m || m.deleted || !isMessageForMe(m, me.id)) return;
+        const cid = m.chatId || GLOBAL_CHAT_ID;
+        if (!convMap.has(cid)) {
+          convMap.set(cid, { chatId: cid, lastMsg: m, count: 1 });
+        } else {
+          const cur = convMap.get(cid);
+          cur.count++;
+          if (parseTimestampMs(m.createdAt) >= parseTimestampMs(cur.lastMsg.createdAt)) {
+            cur.lastMsg = m;
+          }
+        }
+      });
+
+      // Always keep active DM visible in sidebar list even before first message
+      if (activeChatId && activeChatId !== GLOBAL_CHAT_ID && !convMap.has(activeChatId)) {
+        convMap.set(activeChatId, { chatId: activeChatId, lastMsg: null, count: 0 });
+      }
+
+      const globalData = convMap.get(GLOBAL_CHAT_ID) || { chatId: GLOBAL_CHAT_ID, lastMsg: null, count: 0 };
+      const dmEntries = [];
+      convMap.forEach((val, key) => {
+        if (key === GLOBAL_CHAT_ID) return;
+        const partnerId = getChatPartnerId(key, me.id);
+        const partner = getUserById(partnerId);
+        if (!partner) return;
+        if (q && !`${partner.name} @${getUserHandle(partner)}`.toLowerCase().includes(q)) return;
+        dmEntries.push({ ...val, partner });
+      });
+      dmEntries.sort((a, b) =>
+        (parseTimestampMs(b.lastMsg?.createdAt) || 0) - (parseTimestampMs(a.lastMsg?.createdAt) || 0)
+      );
+
+      const globalUnread = getUnreadCountForChat(GLOBAL_CHAT_ID, me.id);
+      const onlineCount = usersList.filter(isUserOnline).length;
+      const showGlobalRow = !q || 'общий чат prism'.includes(q);
+
+      const renderMsgPreview = (lastMsg) => {
+        if (!lastMsg) return 'Пока нет сообщений';
+        const prefix = lastMsg.fromId === me.id
+          ? 'Вы: '
+          : (lastMsg.chatId === GLOBAL_CHAT_ID ? `${(getUserById(lastMsg.fromId)?.name || 'Участник').split(' ')[0]}: ` : '');
+        const body = lastMsg.text ? lastMsg.text : (lastMsg.image ? 'Фото' : 'Сообщение');
+        return prefix + body;
+      };
+
+      const quickUsers = usersList
+        .filter(u => u.id !== me.id)
+        .sort((a, b) => (isUserOnline(b) ? 1 : 0) - (isUserOnline(a) ? 1 : 0))
+        .slice(0, 6);
+
+      const rulesNoticeHtml = chatCloudPermError ? `
+        <div class="rounded-2xl bg-amber-500/15 border border-amber-400/35 px-3.5 py-2.5 text-[11px] font-body text-amber-100 flex flex-col gap-1.5">
+          <div class="font-bold">Синхронизация чата требует обновления правил Firestore</div>
+          <div class="opacity-90">В Firebase Console → Firestore Database → Rules добавьте <code class="bg-black/35 px-1 rounded">|| col == 'prism_messages'</code> в строку с <code class="bg-black/35 px-1 rounded">prism_posts</code> и нажмите Publish.</div>
+          ${isUserOfficialAdmin(me) ? `<div><button type="button" id="chatOpenRulesBtn" class="liquid-btn px-3 py-1 text-[10px]">Открыть правила в Настройках</button></div>` : ''}
+        </div>
+      ` : '';
+
+      // Active conversation panel
+      let activeConvHtml = '';
+      if (activeChatId) {
+        const isGlobal = activeChatId === GLOBAL_CHAT_ID;
+        const partner = isGlobal ? null : getUserById(getChatPartnerId(activeChatId, me.id));
+        const convMsgs = messagesList
+          .filter(m => m && !m.deleted && m.chatId === activeChatId)
+          .sort((a, b) => parseTimestampMs(a.createdAt) - parseTimestampMs(b.createdAt));
+
+        if (convMsgs.length) {
+          markChatRead(activeChatId, Math.max(Date.now(), parseTimestampMs(convMsgs[convMsgs.length - 1].createdAt)));
+        } else {
+          markChatRead(activeChatId, Date.now());
+        }
+
+        let lastDateLbl = '';
+        const messagesHtml = convMsgs.length ? convMsgs.map(m => {
+          const isMine = m.fromId === me.id;
+          const sender = getUserById(m.fromId) || { id: m.fromId, name: 'Участник', username: 'member', color: PROFILE_GRADIENTS[0] };
+          const dateLbl = formatChatDateLabel(m.createdAt);
+          let dateSep = '';
+          if (dateLbl && dateLbl !== lastDateLbl) {
+            lastDateLbl = dateLbl;
+            dateSep = `<div class="flex justify-center my-1.5"><span class="px-3 py-0.5 rounded-full glass-subcard text-[10px] font-body opacity-75">${escapeHtml(dateLbl)}</span></div>`;
+          }
+          const reactions = (m.reactions && typeof m.reactions === 'object') ? m.reactions : {};
+          const reactEntries = Object.entries(reactions).filter(([, arr]) => Array.isArray(arr) && arr.length > 0);
+          const pickerOpen = openChatReactMsgId === m.id;
+          const canDelete = isMine || isUserOfficialAdmin(me);
+
+          return `${dateSep}
+            <div class="flex ${isMine ? 'justify-end' : 'justify-start'} items-end gap-2 min-w-0">
+              ${!isMine && isGlobal ? `
+                <button type="button" data-view-profile="${escapeHtml(sender.id)}" class="bg-transparent border-0 p-0 cursor-pointer shrink-0 mb-1">
+                  ${renderAvatarMarkup(sender, 'w-7 h-7 text-[10px]')}
+                </button>
+              ` : ''}
+              <div class="flex flex-col ${isMine ? 'items-end' : 'items-start'} max-w-[82%] sm:max-w-[74%] min-w-0 gap-1">
+                <div class="${isMine ? 'chat-bubble-out' : 'chat-bubble-in'} px-3.5 py-2 flex flex-col gap-1 min-w-[76px] max-w-full">
+                  ${!isMine && isGlobal ? `
+                    <button type="button" data-view-profile="${escapeHtml(sender.id)}" class="inline-flex items-center gap-1 text-[11px] font-bold text-cyan-300 bg-transparent border-0 p-0 cursor-pointer text-left max-w-full overflow-hidden">
+                      <span class="truncate min-w-0">${escapeHtml(sender.name)}</span>
+                      ${renderVerifiedBadge(sender, 'w-3 h-3')}
+                    </button>
+                  ` : ''}
+
+                  ${m.replyTo && m.replyTo.fromName ? `
+                    <div class="text-[10px] font-body opacity-85 border-l-2 ${isMine ? 'border-white/70 bg-white/15' : 'border-cyan-400/70 bg-white/10'} pl-2 pr-1.5 py-0.5 rounded-r safe-text">
+                      <div class="font-bold truncate">${escapeHtml(m.replyTo.fromName)}</div>
+                      <div class="truncate opacity-80">${escapeHtml(m.replyTo.snippet || '')}</div>
+                    </div>
+                  ` : ''}
+
+                  ${m.image && sanitizeImageUrl(m.image) ? `
+                    <button type="button" data-chat-lightbox="${escapeHtml(m.id)}" class="block rounded-xl overflow-hidden border border-white/20 p-0 cursor-pointer bg-black/25 mt-0.5">
+                      <img src="${escapeHtml(sanitizeImageUrl(m.image))}" alt="Фото" loading="lazy" class="max-w-full max-h-60 object-cover block" />
+                    </button>
+                  ` : ''}
+
+                  ${m.text ? `<div class="text-[13px] font-body leading-snug safe-text whitespace-pre-wrap">${escapeHtml(m.text)}</div>` : ''}
+
+                  <div class="flex items-center justify-end gap-1.5 text-[9.5px] font-body ${isMine ? 'opacity-80' : 'opacity-55'}">
+                    <span>${escapeHtml(formatChatTime(m.createdAt))}</span>
+                    ${isMine ? '<span>✓</span>' : ''}
+                  </div>
+                </div>
+
+                ${reactEntries.length ? `
+                  <div class="flex flex-wrap gap-1 ${isMine ? 'justify-end' : 'justify-start'}">
+                    ${reactEntries.map(([emoji, arr]) => `
+                      <button type="button" data-react-chat-msg="${escapeHtml(m.id)}" data-emoji="${escapeHtml(emoji)}" class="liquid-btn ${arr.includes(me.id) ? 'liquid-btn-active' : ''} px-2 py-0.5 text-[11px]">
+                        <span>${escapeHtml(emoji)}</span>
+                        <span class="text-[10px]">${arr.length}</span>
+                      </button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+
+                <div class="flex items-center gap-1 ${isMine ? 'justify-end' : 'justify-start'}">
+                  <button type="button" data-open-chat-react="${escapeHtml(m.id)}" class="chat-msg-action" title="Реакция" aria-label="Реакция">☺</button>
+                  <button type="button" data-reply-chat-msg="${escapeHtml(m.id)}" class="chat-msg-action" title="Ответить" aria-label="Ответить">↩</button>
+                  ${canDelete ? `<button type="button" data-del-chat-msg="${escapeHtml(m.id)}" class="chat-msg-action text-rose-300" title="Удалить" aria-label="Удалить">×</button>` : ''}
+                </div>
+
+                ${pickerOpen ? `
+                  <div class="glass-subcard rounded-2xl p-2 flex flex-wrap gap-1 max-w-[240px] animate-enter">
+                    ${CHAT_REACTION_EMOJIS.map(em => `
+                      <button type="button" data-react-chat-msg="${escapeHtml(m.id)}" data-emoji="${escapeHtml(em)}" class="reaction-emoji-btn w-8 h-8 text-base ${Array.isArray(reactions[em]) && reactions[em].includes(me.id) ? 'active' : ''}">${em}</button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
+            </div>`;
+        }).join('') : `
+          <div class="h-full flex flex-col items-center justify-center text-center gap-2 opacity-70 p-6">
+            <div class="text-sm font-bold">${isGlobal ? 'Общий чат пуст' : 'Начните переписку'}</div>
+            <p class="text-xs font-body max-w-xs">${isGlobal ? 'Напишите первое сообщение — его увидят все участники Prism.' : `Отправьте сообщение пользователю ${escapeHtml(partner?.name || 'участнику')}.`}</p>
+          </div>
+        `;
+
+        activeConvHtml = `
+          <div class="flex flex-col h-full min-h-0 min-w-0">
+            <!-- Шапка диалога -->
+            <div class="flex items-center gap-2.5 p-3 border-b border-white/10 shrink-0 min-w-0">
+              <button type="button" id="chatBackToListBtn" class="lg:hidden liquid-btn w-8 h-8 p-0 text-sm shrink-0" aria-label="Назад к списку">←</button>
+              ${isGlobal ? `
+                <div class="w-9 h-9 rounded-full shrink-0 flex items-center justify-center font-extrabold text-white text-sm" style="background:linear-gradient(135deg,#635bff,#06b6d4,#f43f97)">#</div>
+                <div class="min-w-0 flex-1 overflow-hidden">
+                  <div class="text-sm font-extrabold truncate">Общий чат Prism</div>
+                  <div class="text-[11px] font-body opacity-70 truncate">${usersList.length} участников · ${onlineCount} онлайн</div>
+                </div>
+              ` : `
+                <button type="button" data-view-profile="${escapeHtml(partner?.id || '')}" class="flex items-center gap-2.5 min-w-0 flex-1 overflow-hidden text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
+                  <div class="relative shrink-0">
+                    ${renderAvatarMarkup(partner || { name: 'Участник', color: PROFILE_GRADIENTS[0] }, 'w-9 h-9 text-xs')}
+                    ${partner && isUserOnline(partner) ? '<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
+                  </div>
+                  <div class="min-w-0 flex-1 overflow-hidden">
+                    <div class="text-sm font-extrabold flex items-center gap-1 min-w-0">
+                      ${renderDisplayNameHtml(partner || { name: 'Участник' })}
+                      ${partner ? renderVerifiedBadge(partner, 'w-3.5 h-3.5') : ''}
+                    </div>
+                    <div class="text-[11px] font-body opacity-70 truncate">${partner && isUserOnline(partner) ? 'в сети' : (partner ? 'был(а) ' + formatRelativeTime(partner.lastSeen) : '')}</div>
+                  </div>
+                </button>
+              `}
+            </div>
+
+            <!-- Сообщения -->
+            <div id="chatMessagesScroll" class="flex-1 overflow-y-auto p-3 flex flex-col gap-2 min-h-0">
+              ${messagesHtml}
+            </div>
+
+            <!-- Ответ / Фото превью -->
+            ${(chatReplyTarget || chatPendingImage) ? `
+              <div class="px-3 pt-2 flex flex-col gap-1.5 border-t border-white/10 shrink-0">
+                ${chatReplyTarget ? `
+                  <div class="flex items-center justify-between gap-2 px-3 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-400/30 text-[11px] font-body">
+                    <span class="truncate min-w-0">↩ <strong>${escapeHtml(chatReplyTarget.fromName)}</strong>: ${escapeHtml(chatReplyTarget.snippet)}</span>
+                    <button type="button" id="chatCancelReplyBtn" class="bg-transparent border-0 text-inherit cursor-pointer font-bold px-1 shrink-0">×</button>
+                  </div>
+                ` : ''}
+                ${chatPendingImage ? `
+                  <div class="relative inline-block self-start">
+                    <img src="${escapeHtml(chatPendingImage)}" alt="Превью" class="h-16 rounded-xl border border-white/25 object-cover block" />
+                    <button type="button" id="chatRemoveImgBtn" class="liquid-btn liquid-btn-danger absolute -top-1.5 -right-1.5 w-5 h-5 p-0 text-[10px]">×</button>
+                  </div>
+                ` : ''}
+              </div>
+            ` : ''}
+
+            <!-- Поле ввода -->
+            <form id="chatSendForm" class="p-2.5 sm:p-3 border-t border-white/10 flex items-center gap-2 shrink-0 min-w-0">
+              <label for="chatImageInput" class="liquid-btn w-9 h-9 p-0 shrink-0 cursor-pointer" title="Прикрепить фото" aria-label="Прикрепить фото">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><polyline points="21 15 16 10 5 21" /></svg>
+              </label>
+              <input id="chatImageInput" type="file" accept="image/*" class="hidden" />
+              <input id="chatMessageInput" type="text" maxlength="2000" autocomplete="off" placeholder="Написать сообщение..." class="glass-input flex-1 min-w-0 rounded-full px-4 py-2 text-sm" />
+              <button type="submit" class="liquid-btn liquid-btn-primary w-9 h-9 sm:w-auto sm:px-4 p-0 sm:py-2 shrink-0 text-xs" aria-label="Отправить">
+                <svg class="w-4 h-4 sm:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+                <span class="hidden sm:inline">Отправить</span>
+              </button>
+            </form>
+          </div>
+        `;
+      } else {
+        activeConvHtml = `
+          <div class="hidden lg:flex flex-col items-center justify-center h-full text-center gap-3 p-6 opacity-80">
+            <div class="w-14 h-14 rounded-2xl glass-subcard flex items-center justify-center">
+              <svg class="w-7 h-7 opacity-85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+            </div>
+            <div class="text-base font-extrabold">Выберите чат</div>
+            <p class="text-xs font-body opacity-75 max-w-xs">Откройте «Общий чат Prism» или начните личную переписку с любым участником.</p>
+            <button type="button" data-select-chat="${GLOBAL_CHAT_ID}" class="liquid-btn liquid-btn-primary px-5 py-2 text-xs">Открыть общий чат</button>
+          </div>
+        `;
+      }
+
+      section.innerHTML = `
+        ${rulesNoticeHtml}
+        <div class="glass-panel rounded-3xl overflow-hidden chat-shell grid grid-cols-1 lg:grid-cols-12">
+          <!-- Список чатов -->
+          <div class="${activeChatId ? 'hidden lg:flex' : 'flex'} lg:col-span-4 flex-col min-h-0 min-w-0 lg:border-r lg:border-white/10">
+            <div class="p-3.5 border-b border-white/10 flex flex-col gap-2.5 shrink-0">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="text-xl font-extrabold">Чаты</h2>
+                <button type="button" id="openNewChatBtn" class="liquid-btn liquid-btn-primary px-3 py-1.5 text-[11px]">+ Новый</button>
+              </div>
+              <input id="chatSearchInput" type="search" value="${escapeHtml(chatSearchQuery)}" placeholder="Поиск диалогов..." class="glass-input w-full rounded-full px-3.5 py-2 text-xs" />
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-2.5 flex flex-col gap-1.5 min-h-0">
+              ${showGlobalRow ? `
+                <button type="button" data-select-chat="${GLOBAL_CHAT_ID}" class="glass-subcard rounded-2xl p-2.5 flex items-center gap-2.5 text-left w-full border-0 text-inherit cursor-pointer transition-all ${activeChatId === GLOBAL_CHAT_ID ? 'ring-2 ring-cyan-400/70 bg-white/15' : 'hover:bg-white/10'}">
+                  <div class="w-10 h-10 rounded-full shrink-0 flex items-center justify-center font-extrabold text-white" style="background:linear-gradient(135deg,#635bff,#06b6d4,#f43f97)">#</div>
+                  <div class="min-w-0 flex-1 overflow-hidden">
+                    <div class="flex items-center justify-between gap-2 min-w-0">
+                      <span class="text-xs font-extrabold truncate min-w-0">Общий чат Prism</span>
+                      <span class="text-[10px] font-body opacity-60 shrink-0">${globalData.lastMsg ? escapeHtml(formatChatTime(globalData.lastMsg.createdAt)) : ''}</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 min-w-0 mt-0.5">
+                      <span class="text-[11px] font-body opacity-70 truncate min-w-0">${escapeHtml(renderMsgPreview(globalData.lastMsg))}</span>
+                      ${globalUnread > 0 ? `<span class="shrink-0 px-1.5 py-0.5 rounded-full bg-cyan-500 text-white text-[9.5px] font-bold">${globalUnread > 99 ? '99+' : globalUnread}</span>` : ''}
+                    </div>
+                  </div>
+                </button>
+              ` : ''}
+
+              ${dmEntries.map(entry => {
+                const u = entry.partner;
+                const online = isUserOnline(u);
+                const unread = getUnreadCountForChat(entry.chatId, me.id);
+                return `
+                  <button type="button" data-select-chat="${escapeHtml(entry.chatId)}" class="glass-subcard rounded-2xl p-2.5 flex items-center gap-2.5 text-left w-full border-0 text-inherit cursor-pointer transition-all ${activeChatId === entry.chatId ? 'ring-2 ring-fuchsia-400/70 bg-white/15' : 'hover:bg-white/10'}">
+                    <div class="relative shrink-0">
+                      ${renderAvatarMarkup(u, 'w-10 h-10 text-xs')}
+                      ${online ? '<span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
+                    </div>
+                    <div class="min-w-0 flex-1 overflow-hidden">
+                      <div class="flex items-center justify-between gap-2 min-w-0">
+                        <span class="text-xs font-bold inline-flex items-center gap-1 min-w-0 overflow-hidden">
+                          ${renderDisplayNameHtml(u)}
+                          ${renderVerifiedBadge(u, 'w-3 h-3')}
+                        </span>
+                        <span class="text-[10px] font-body opacity-60 shrink-0">${entry.lastMsg ? escapeHtml(formatChatTime(entry.lastMsg.createdAt)) : ''}</span>
+                      </div>
+                      <div class="flex items-center justify-between gap-2 min-w-0 mt-0.5">
+                        <span class="text-[11px] font-body opacity-70 truncate min-w-0">${escapeHtml(renderMsgPreview(entry.lastMsg))}</span>
+                        ${unread > 0 ? `<span class="shrink-0 px-1.5 py-0.5 rounded-full bg-emerald-500 text-white text-[9.5px] font-bold">${unread > 99 ? '99+' : unread}</span>` : ''}
+                      </div>
+                    </div>
+                  </button>
+                `;
+              }).join('')}
+
+              ${!dmEntries.length && quickUsers.length && !q ? `
+                <div class="pt-3 px-1 flex flex-col gap-2">
+                  <div class="text-[10px] font-body uppercase tracking-wider opacity-55">Написать участнику</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${quickUsers.map(u => `
+                      <button type="button" data-open-dm="${escapeHtml(u.id)}" class="liquid-btn px-2.5 py-1 text-[11px] max-w-full">
+                        ${renderAvatarMarkup(u, 'w-4 h-4 text-[7px]')}
+                        <span class="truncate max-w-[110px]">${escapeHtml(u.name)}</span>
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </div>
+
+          <!-- Окно активного диалога -->
+          <div class="${activeChatId ? 'flex' : 'hidden lg:flex'} lg:col-span-8 flex-col min-h-0 min-w-0">
+            ${activeConvHtml}
+          </div>
+        </div>
+      `;
+
+      // Bind panel controls
+      document.getElementById('openNewChatBtn')?.addEventListener('click', openNewChatModal);
+      document.getElementById('chatOpenRulesBtn')?.addEventListener('click', () => {
+        settingsSubTab = 'security';
+        switchTab('settings');
+      });
+      document.getElementById('chatBackToListBtn')?.addEventListener('click', () => {
+        activeChatId = null;
+        chatReplyTarget = null;
+        chatPendingImage = null;
+        openChatReactMsgId = null;
+        renderChatsSection(me);
+      });
+      document.getElementById('chatCancelReplyBtn')?.addEventListener('click', () => {
+        chatReplyTarget = null;
+        renderChatsSection(me);
+      });
+      document.getElementById('chatRemoveImgBtn')?.addEventListener('click', () => {
+        chatPendingImage = null;
+        renderChatsSection(me);
+      });
+
+      const csInp = document.getElementById('chatSearchInput');
+      csInp?.addEventListener('input', (e) => {
+        chatSearchQuery = e.target.value;
+        renderChatsSection(me);
+        const inp = document.getElementById('chatSearchInput');
+        if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+      });
+
+      const imgInp = document.getElementById('chatImageInput');
+      imgInp?.addEventListener('change', async (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        try {
+          chatPendingImage = await compressImageFile(file, 720, 720, 0.68);
+          renderChatsSection(me);
+        } catch (err) {
+          showToast('Не удалось обработать изображение.', 'error');
+        }
+        e.target.value = '';
+      });
+
+      // Restore draft & focus
+      const msgInput = document.getElementById('chatMessageInput');
+      if (msgInput && prevDraft && opts.preserveInput) {
+        msgInput.value = prevDraft;
+        if (prevHadFocus) {
+          msgInput.focus();
+          msgInput.setSelectionRange(prevDraft.length, prevDraft.length);
+        }
+      }
+
+      // Restore / auto-scroll
+      const scrollEl = document.getElementById('chatMessagesScroll');
+      if (scrollEl) {
+        if (chatShouldScrollBottom || wasNearBottom) {
+          scrollEl.scrollTop = scrollEl.scrollHeight;
+          chatShouldScrollBottom = false;
+        } else {
+          scrollEl.scrollTop = prevScrollTop;
+        }
+      }
+
+      // Bind send form
+      document.getElementById('chatSendForm')?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (inFlightActions.has('chatSend')) return;
+        if (me.muted && !isUserOfficialAdmin(me)) {
+          showToast('Вы не можете писать в чат, пока действует мут.', 'error');
+          return;
+        }
+        const inp = document.getElementById('chatMessageInput');
+        const text = sanitizeText(inp?.value, 2000);
+        if (!text && !chatPendingImage) return;
+        const rl = PrismShield.check('message');
+        if (!rl.ok) { showToast(rl.message, 'error'); return; }
+
+        const isGlobal = activeChatId === GLOBAL_CHAT_ID;
+        const toId = isGlobal ? null : getChatPartnerId(activeChatId, me.id);
+        const msg = {
+          id: uid('msg'),
+          chatId: activeChatId,
+          chatType: isGlobal ? 'global' : 'dm',
+          fromId: me.id,
+          toId,
+          participants: isGlobal ? [GLOBAL_CHAT_ID] : [me.id, toId].filter(Boolean),
+          text,
+          image: chatPendingImage || null,
+          replyTo: chatReplyTarget || null,
+          reactions: {},
+          createdAt: new Date().toISOString()
+        };
+
+        if (inp) inp.value = '';
+        chatReplyTarget = null;
+        chatPendingImage = null;
+        openChatReactMsgId = null;
+        chatShouldScrollBottom = true;
+        inFlightActions.add('chatSend');
+
+        try {
+          await dbCreate('prism_messages', msg.id, msg);
+          chatCloudPermError = false;
+          markChatRead(activeChatId, Date.now());
+          appHaptic(8);
+          renderSidebarAndMobile(me);
+          renderChatsSection(me);
+        } catch (err) {
+          const code = String(err?.code || err?.message || '');
+          if (code.includes('permission-denied')) {
+            chatCloudPermError = true;
+            // Save locally so message isn't lost while user updates Firestore rules
+            if (!messagesList.some(x => x.id === msg.id)) messagesList.push(msg);
+            persistCoreLocal('prism_messages', messagesList);
+            renderChatsSection(me);
+            showToast('Добавьте prism_messages в правила Firestore для синхронизации чата.', 'error');
+          } else {
+            showToast('Не удалось отправить сообщение.', 'error');
+          }
+        } finally {
+          inFlightActions.delete('chatSend');
+        }
+      });
     }
 
     function renderPeopleSection(me) {
@@ -4275,7 +5332,7 @@
               return `
                 <div class="glass-panel rounded-3xl p-4 flex flex-col gap-3 animate-enter">
                   <div class="flex flex-wrap items-start justify-between gap-3">
-                    <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-start gap-3 min-w-0 flex-1 text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
+                    <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-start gap-3 min-w-0 w-full flex-1 overflow-hidden text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
                       <div class="relative shrink-0">
                         ${renderAvatarMarkup(u, 'w-12 h-12 text-sm')}
                         ${online ? '<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 ring-2 ring-slate-900"></span>' : ''}
@@ -4285,15 +5342,16 @@
                           <span class="truncate">${escapeHtml(u.name)}</span>
                           ${renderVerifiedBadge(u, 'w-4 h-4')}
                         </div>
-                        <div class="text-xs font-body opacity-70 truncate">@${escapeHtml(getUserHandle(u))} · ${online ? 'онлайн' : 'был(а) ' + formatRelativeTime(u.lastSeen)} · подписчиков: ${followersCount}</div>
+                        <div class="text-xs font-body opacity-70 break-words leading-snug">@${escapeHtml(getUserHandle(u))} · ${online ? 'онлайн' : 'был(а) ' + formatRelativeTime(u.lastSeen)} · подписчиков: ${followersCount}</div>
                         ${u.bio ? `<p class="text-xs font-body opacity-85 mt-1.5 safe-text">${escapeHtml(u.bio)}</p>` : ''}
                       </div>
                     </button>
                   </div>
 
                   <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-white/10">
-                    <button type="button" data-toggle-follow="${escapeHtml(u.id)}" class="liquid-btn ${following ? 'liquid-btn-active' : 'liquid-btn-primary'} px-3.5 py-1.5 text-xs">
-                      ${following ? 'Вы подписаны' : 'Подписаться'}
+                    <button type="button" data-open-dm="${escapeHtml(u.id)}" class="liquid-btn liquid-btn-primary px-3.5 py-1.5 text-xs">Написать</button>
+                    <button type="button" data-toggle-follow="${escapeHtml(u.id)}" class="liquid-btn ${following ? 'liquid-btn-active' : ''} px-3.5 py-1.5 text-xs">
+                      ${following ? 'Подписаны' : 'Подписаться'}
                     </button>
                     ${actionButtons}
                     <button type="button" data-view-profile="${escapeHtml(u.id)}" class="liquid-btn px-3.5 py-1.5 text-xs">Профиль</button>
@@ -4385,7 +5443,7 @@
           </div>
 
           <div class="p-4 sm:p-6 flex flex-col gap-4">
-            <div class="flex flex-wrap items-end justify-between gap-3 -mt-14 sm:-mt-16 relative z-10">
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 -mt-12 sm:-mt-16 relative z-10">
               <div class="relative">
                 <div class="p-1 rounded-full bg-slate-950/55 backdrop-blur-md">
                   ${renderAvatarMarkup(target, 'w-20 h-20 sm:w-24 sm:h-24 text-2xl')}
@@ -4400,7 +5458,10 @@
                   ${target.avatar ? `<button type="button" id="profileRemoveAvatarBtn" class="liquid-btn liquid-btn-danger px-3.5 py-2 text-xs">Убрать фото</button>` : ''}
                   <button type="button" id="profileEditSettingsBtn" class="liquid-btn px-4 py-2 text-xs">Редактировать</button>
                 ` : `
-                  <button type="button" data-toggle-follow="${escapeHtml(target.id)}" class="liquid-btn ${followingTarget ? 'liquid-btn-active' : 'liquid-btn-primary'} px-4 py-2 text-xs">
+                  <button type="button" data-open-dm="${escapeHtml(target.id)}" class="liquid-btn liquid-btn-primary px-4 py-2 text-xs">
+                    Написать
+                  </button>
+                  <button type="button" data-toggle-follow="${escapeHtml(target.id)}" class="liquid-btn ${followingTarget ? 'liquid-btn-active' : ''} px-4 py-2 text-xs">
                     ${followingTarget ? 'Вы подписаны' : 'Подписаться'}
                   </button>
                   ${relationBtns}
@@ -4628,7 +5689,7 @@
                     const activeBasic = BASIC_THEMES[appearance.theme] ? appearance.theme : (!GRADIENT_THEMES[appearance.theme] ? 'black' : '');
                     const isSelected = activeBasic === key;
                     return `
-                      <button type="button" data-basic-theme="${key}" class="liquid-btn ${isSelected ? 'liquid-btn-active' : ''} py-2.5 px-3 text-xs justify-start">
+                      <button type="button" data-basic-theme="${key}" class="liquid-btn ${isSelected ? 'liquid-btn-active' : ''} w-full min-w-0 py-2 px-2 sm:px-3 text-xs justify-start">
                         <span class="w-5 h-5 rounded-full shrink-0 border border-white/40" style="background:${swatchBg}"></span>
                         <span class="truncate">${th.name}</span>
                       </button>`;
@@ -4776,7 +5837,7 @@
               <div class="rounded-2xl glass-subcard p-4 flex flex-col gap-2.5">
                 <div class="text-xs font-bold">Проверка перевода</div>
                 <div class="flex flex-wrap gap-2">
-                  <input id="testTranslateInput" type="text" value="Hello! Welcome to Prism." class="glass-input flex-1 min-w-[180px] rounded-xl px-3.5 py-2 text-xs" />
+                  <input id="testTranslateInput" type="text" value="Hello! Welcome to Prism." class="glass-input flex-1 min-w-0 w-full sm:w-auto rounded-xl px-3.5 py-2 text-xs" />
                   <button type="button" id="runTestTranslateBtn" class="liquid-btn liquid-btn-primary px-4 py-2 text-xs">Перевести</button>
                 </div>
                 <div id="testTranslateResult" class="text-xs font-body opacity-85 safe-text"></div>
@@ -4828,7 +5889,7 @@
                       ${isThemesFeat ? `
                         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2 border-t border-white/10">
                           ${Object.entries(GRADIENT_THEMES).map(([key, th]) => `
-                            <button type="button" data-theme-preset="${key}" ${isVerified && enabled ? '' : 'disabled'} class="liquid-btn ${activeGradTheme === key ? 'liquid-btn-active' : ''} py-2 px-3 text-xs justify-start">
+                            <button type="button" data-theme-preset="${key}" ${isVerified && enabled ? '' : 'disabled'} class="liquid-btn ${activeGradTheme === key ? 'liquid-btn-active' : ''} w-full min-w-0 py-2 px-2.5 text-xs justify-start">
                               <span class="w-4 h-4 rounded-full shrink-0 border border-white/40" style="background:linear-gradient(135deg, ${th.o1}, ${th.o3}, ${th.o2})"></span>
                               <span class="truncate">${th.name}</span>
                             </button>
@@ -4884,7 +5945,7 @@
                     return `
                       <div class="glass-subcard rounded-2xl p-3.5 flex flex-col gap-2.5">
                         <div class="flex items-center justify-between gap-2.5">
-                          <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-center gap-2.5 min-w-0 flex-1 text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
+                          <button type="button" data-view-profile="${escapeHtml(u.id)}" class="flex items-center gap-2.5 min-w-0 flex-1 overflow-hidden text-left bg-transparent border-0 text-inherit cursor-pointer p-0">
                             ${renderAvatarMarkup(u, 'w-10 h-10 text-xs')}
                             <div class="min-w-0 flex-1">
                               <div class="text-xs font-extrabold flex items-center gap-1 min-w-0">
@@ -4990,7 +6051,7 @@
                   </div>
                 </div>
                 ${isAdmin ? `
-                  <details class="rounded-xl bg-white/5 p-3 mt-1">
+                  <details class="rounded-xl bg-white/5 p-3 mt-1 min-w-0 max-w-full overflow-hidden">
                     <summary class="text-xs font-semibold cursor-pointer select-none">Серверные правила Firestore (для максимальной защиты)</summary>
                     <p class="text-[11px] opacity-75 mt-2">Вставьте эти правила в Firebase Console -> Firestore Database -> Rules и включите Firebase App Check:</p>
                     <pre id="firestoreRulesCode" class="mt-2 p-2.5 rounded-xl bg-black/45 text-[10px] font-mono overflow-x-auto select-all whitespace-pre">rules_version = '2';
@@ -5011,7 +6072,7 @@ service cloud.firestore {
       allow create, update, delete: if request.auth != null;
     }
     match /artifacts/{appId}/public/data/{col}/{docId} {
-      allow read, write: if request.auth != null && (col == 'prism_posts' || col == 'prism_friendships');
+      allow read, write: if request.auth != null && (col == 'prism_posts' || col == 'prism_friendships' || col == 'prism_messages');
     }
   }
 }</pre>
@@ -5025,7 +6086,10 @@ service cloud.firestore {
                   <div class="text-sm font-syne font-bold">Мобильное приложение Prism</div>
                   <div class="opacity-75 mt-0.5">${isStandaloneApp ? 'Запущено в полноэкранном режиме приложения' : 'Установите Prism на экран телефона Android или iPhone без App Store и Google Play'}</div>
                 </div>
-                <button type="button" id="settingsInstallAppBtn" class="liquid-btn ${isStandaloneApp ? '' : 'liquid-btn-primary'} px-4 py-2 text-xs">${isStandaloneApp ? 'Установлено' : 'Установить на телефон'}</button>
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" id="settingsInstallAppBtn" class="liquid-btn ${isStandaloneApp ? '' : 'liquid-btn-primary'} px-4 py-2 text-xs">${isStandaloneApp ? 'Установлено' : 'Установить на телефон'}</button>
+                  <a href="./download.html" class="liquid-btn px-4 py-2 text-xs no-underline">Скачать (ПК / APK / iOS)</a>
+                </div>
               </div>
 
               <div class="rounded-2xl glass-subcard p-4 flex flex-col gap-2 text-xs font-body">
@@ -5721,7 +6785,7 @@ service cloud.firestore {
           return;
         }
         if (!auth) {
-          gErr.textContent = 'Firebase Auth не подключён. Проверьте соединение с облаком.';
+          gErr.textContent = 'Сервис входа недоступен. Проверьте подключение к сети.';
           gErr.classList.remove('hidden');
           return;
         }
@@ -5997,6 +7061,17 @@ service cloud.firestore {
       });
 
       document.getElementById('mobileDiscoverBtn')?.addEventListener('click', openMobileDiscoverSheet);
+      document.getElementById('newChatCloseBtn')?.addEventListener('click', () => {
+        document.getElementById('newChatModal')?.classList.add('hidden');
+      });
+      document.getElementById('newChatModal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'newChatModal') document.getElementById('newChatModal').classList.add('hidden');
+      });
+      document.getElementById('newChatSearchInput')?.addEventListener('input', (e) => {
+        newChatSearchQuery = e.target.value;
+        renderNewChatModalList();
+      });
+
       document.getElementById('mobileDiscoverCloseBtn')?.addEventListener('click', () => {
         document.getElementById('mobileDiscoverSheet').classList.add('hidden');
       });
@@ -6020,7 +7095,7 @@ service cloud.firestore {
       window.addEventListener('touchstart', (e) => {
         if (window.scrollY <= 2 && e.touches.length === 1 && !document.getElementById('mainApp').classList.contains('hidden')) {
           const t = e.target;
-          if (t && (t.closest('#composerSheetBackdrop.mobile-sheet-open') || t.closest('#mobileDiscoverSheet') || t.closest('#mediaLightbox'))) return;
+          if (t && (t.closest('#composerSheetBackdrop.mobile-sheet-open') || t.closest('#mobileDiscoverSheet') || t.closest('#newChatModal') || t.closest('#chatsSection') || t.closest('#mediaLightbox'))) return;
           ptrStartY = e.touches[0].clientY;
           ptrPulling = true;
         }
@@ -6090,6 +7165,7 @@ service cloud.firestore {
           closeForgotPassModal();
           closeMobileComposeSheet();
           document.getElementById('mobileDiscoverSheet')?.classList.add('hidden');
+          document.getElementById('newChatModal')?.classList.add('hidden');
           document.getElementById('installAppModal')?.classList.add('hidden');
         } else if (e.key === 'ArrowLeft' && !document.getElementById('mediaLightbox').classList.contains('hidden')) {
           stepLightbox(-1);
@@ -6256,6 +7332,104 @@ service cloud.firestore {
           const targetNav = dynNavBtn.getAttribute('data-nav');
           if (targetNav === 'profile') viewingUserId = currentAccountId;
           switchTab(targetNav);
+          return;
+        }
+
+        const openDmBtn = e.target.closest('[data-open-dm]');
+        if (openDmBtn) {
+          openChatWithUser(openDmBtn.getAttribute('data-open-dm'));
+          return;
+        }
+
+        const selectChatBtn = e.target.closest('[data-select-chat]');
+        if (selectChatBtn) {
+          activeChatId = selectChatBtn.getAttribute('data-select-chat');
+          chatReplyTarget = null;
+          chatPendingImage = null;
+          openChatReactMsgId = null;
+          chatShouldScrollBottom = true;
+          markChatRead(activeChatId, Date.now());
+          document.getElementById('newChatModal')?.classList.add('hidden');
+          if (activeTab !== 'chats') switchTab('chats');
+          else {
+            renderSidebarAndMobile(me);
+            renderChatsSection(me);
+          }
+          return;
+        }
+
+        const chatLbBtn = e.target.closest('[data-chat-lightbox]');
+        if (chatLbBtn) {
+          const mid = chatLbBtn.getAttribute('data-chat-lightbox');
+          const msg = messagesList.find(m => m.id === mid);
+          if (msg && msg.image) openLightbox([sanitizeImageUrl(msg.image)], 0);
+          return;
+        }
+
+        const openChatReactBtn = e.target.closest('[data-open-chat-react]');
+        if (openChatReactBtn) {
+          const mid = openChatReactBtn.getAttribute('data-open-chat-react');
+          openChatReactMsgId = openChatReactMsgId === mid ? null : mid;
+          renderChatsSection(me, { preserveInput: true });
+          return;
+        }
+
+        const reactChatBtn = e.target.closest('[data-react-chat-msg]');
+        if (reactChatBtn) {
+          const rl = PrismShield.check('engage');
+          if (!rl.ok) { showToast(rl.message, 'error'); return; }
+          const mid = reactChatBtn.getAttribute('data-react-chat-msg');
+          const emoji = reactChatBtn.getAttribute('data-emoji');
+          const msg = messagesList.find(m => m.id === mid);
+          if (!msg || !emoji) return;
+          const nextReactions = { ...(msg.reactions || {}) };
+          const set = new Set(Array.isArray(nextReactions[emoji]) ? nextReactions[emoji] : []);
+          if (set.has(me.id)) set.delete(me.id);
+          else set.add(me.id);
+          if (set.size > 0) nextReactions[emoji] = Array.from(set);
+          else delete nextReactions[emoji];
+          openChatReactMsgId = null;
+          try {
+            await dbUpdate('prism_messages', msg._docId || mid, { reactions: nextReactions });
+          } catch (err) {
+            msg.reactions = nextReactions;
+            persistCoreLocal('prism_messages', messagesList);
+          }
+          renderChatsSection(me, { preserveInput: true });
+          return;
+        }
+
+        const replyChatBtn = e.target.closest('[data-reply-chat-msg]');
+        if (replyChatBtn) {
+          const mid = replyChatBtn.getAttribute('data-reply-chat-msg');
+          const msg = messagesList.find(m => m.id === mid);
+          if (!msg) return;
+          const sender = getUserById(msg.fromId) || { name: 'Участник' };
+          chatReplyTarget = {
+            id: msg.id,
+            fromId: msg.fromId,
+            fromName: sender.name,
+            snippet: msg.text ? String(msg.text).slice(0, 80) : 'Фото'
+          };
+          renderChatsSection(me, { preserveInput: true });
+          document.getElementById('chatMessageInput')?.focus();
+          return;
+        }
+
+        const delChatBtn = e.target.closest('[data-del-chat-msg]');
+        if (delChatBtn) {
+          const mid = delChatBtn.getAttribute('data-del-chat-msg');
+          const msg = messagesList.find(m => m.id === mid);
+          if (!msg || (msg.fromId !== me.id && !isUserOfficialAdmin(me))) return;
+          openConfirm('Удалить сообщение?', 'Сообщение будет удалено из переписки.', async () => {
+            try {
+              await dbDelete('prism_messages', mid, msg._docId || mid);
+              renderChatsSection(me, { preserveInput: true });
+              showToast('Сообщение удалено.', 'info');
+            } catch (err) {
+              showToast('Не удалось удалить сообщение. Проверьте подключение.', 'error');
+            }
+          });
           return;
         }
 
@@ -6456,7 +7630,7 @@ service cloud.firestore {
             renderAll();
             showToast(nextVer ? `Выдана официальная галочка: ${targetUser.name}` : `Галочка снята: ${targetUser.name}`, 'success');
           } catch (err) {
-            showToast('Не удалось обновить статус в облаке.', 'error');
+            showToast('Не удалось обновить статус.', 'error');
           }
           return;
         }
@@ -6484,7 +7658,7 @@ service cloud.firestore {
             renderAll();
             showToast(nextMuted ? `Выдан мут пользователю ${targetUser.name}` : `Мут снят с ${targetUser.name}`, 'success');
           } catch (err) {
-            showToast('Не удалось обновить мут в облаке.', 'error');
+            showToast('Не удалось обновить мут.', 'error');
           }
           return;
         }
@@ -6501,7 +7675,7 @@ service cloud.firestore {
               renderAll();
               showToast(`Пользователь ${targetUser.name} разблокирован.`, 'success');
             } catch (err) {
-              showToast('Не удалось разблокировать пользователя в облаке.', 'error');
+              showToast('Не удалось разблокировать пользователя.', 'error');
             }
           } else {
             banningUserId = targetId;
@@ -6558,6 +7732,11 @@ service cloud.firestore {
                 await dbDelete('prism_friendships', f.id, f._docId || f.id);
               }
 
+              const userMsgs = messagesList.filter(m => m.fromId === targetId || m.toId === targetId);
+              for (const m of userMsgs) {
+                try { await dbDelete('prism_messages', m.id, m._docId || m.id); } catch (e) {}
+              }
+
               await deleteAuthVault(targetId);
               await dbDelete('prism_users', targetId, targetDocId);
 
@@ -6584,7 +7763,7 @@ service cloud.firestore {
               showToast('Пост удалён для всех.', 'success');
             } catch (err) {
               console.error('Delete post cloud error:', err);
-              showToast('Не удалось удалить пост в облаке — проверьте правила Firestore и подключение.', 'error');
+              showToast('Не удалось удалить пост — проверьте правила Firestore и подключение.', 'error');
             }
           });
           return;
@@ -6605,7 +7784,7 @@ service cloud.firestore {
             showToast('Комментарий удалён для всех.', 'info');
           } catch (err) {
             console.error('Delete comment cloud error:', err);
-            showToast('Не удалось удалить комментарий в облаке.', 'error');
+            showToast('Не удалось удалить комментарий.', 'error');
           }
           return;
         }
@@ -6845,6 +8024,29 @@ service cloud.firestore {
         trySyncLocalUp();
         if (getCurrentUser()) renderAll({ fromSnapshot: true });
       }, () => {});
+
+      onSnapshot(collection(db, 'artifacts', appId, 'public', 'data', 'prism_messages'), (snap) => {
+        chatCloudPermError = false;
+        markCloudReady();
+        messagesList = snap.docs
+          .map(d => ({ ...d.data(), id: d.data().id || d.id, _docId: d.id }))
+          .filter(m => !m.deleted);
+        writeJsonLS(CORE_KEYS.messages, messagesList);
+        idbSet(CORE_KEYS.messages, messagesList);
+        const meNow = getCurrentUser();
+        if (meNow) {
+          renderSidebarAndMobile(meNow);
+          if (activeTab === 'chats') renderChatsSection(meNow, { preserveInput: true });
+        }
+      }, (err) => {
+        const code = String(err?.code || err?.message || '');
+        if (code.includes('permission-denied')) {
+          chatCloudPermError = true;
+          if (activeTab === 'chats' && getCurrentUser()) {
+            renderChatsSection(getCurrentUser(), { preserveInput: true });
+          }
+        }
+      });
     }
 
     async function boot() {
@@ -6861,7 +8063,7 @@ service cloud.firestore {
         try {
           const params = new URLSearchParams(window.location.search);
           const urlTab = params.get('tab');
-          if (['feed', 'subscriptions', 'people', 'saved', 'profile', 'settings'].includes(urlTab)) {
+          if (['feed', 'chats', 'subscriptions', 'people', 'saved', 'profile', 'settings'].includes(urlTab)) {
             activeTab = urlTab;
           }
           if (params.get('action') === 'compose') {
